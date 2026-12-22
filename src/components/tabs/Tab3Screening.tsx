@@ -1074,9 +1074,6 @@ export const Tab3Screening: React.FC<Tab3ScreeningProps> = ({
                 แท่งนอนสี #5d2a1a เรียงมากไปน้อย พร้อมตัวเลขกำกับ (% Risk Prevalence)
               </p>
             </div>
-            <span className="text-xs px-3 py-1 rounded-full bg-white text-[#5f6370] border border-[#ececec]">
-              WHO ICOPE
-            </span>
           </div>
 
           <div className="h-[380px] sm:h-[400px] w-full mt-4 min-w-0">
