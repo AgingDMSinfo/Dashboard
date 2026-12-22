@@ -436,7 +436,10 @@ export const Tab3Screening: React.FC<Tab3ScreeningProps> = ({
             <div className={selectBoxClass}>
               <select value={dataMonth} onChange={(e) => setDataMonth(e.target.value)} className={selectClass} aria-label="เลือกเดือน">
                 {(hasYearly || monthOptions.length === 0) && <option value={YEARLY}>ทั้งปีงบประมาณ</option>}
-                {fiscalMonths(dataYear).map(ym => {
+                {fiscalMonths(dataYear)
+                  // In a year with monthly data, hide months before the first snapshot (no data can ever exist for them)
+                  .filter(ym => monthOptions.length === 0 || ym >= monthOptions[monthOptions.length - 1].month)
+                  .map(ym => {
                   const snap = monthOptions.find(s => s.month === ym);
                   const note = snap ? '' : ym > currentMonthKey() ? ` (รออัปเดต ${updateDayLabel(ym)})` : ' (ไม่มีข้อมูล)';
                   return (
