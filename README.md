@@ -48,6 +48,23 @@ http://localhost:5173
 
 ---
 
+## 🔄 การอัปเดตข้อมูลคัดกรอง 9 ด้านอัตโนมัติ (รายเดือน)
+
+* **แหล่งข้อมูล:** ตาราง `s_aged9` ระบบ HDC กระทรวงสาธารณสุข ผ่าน [MoPH Open Data](https://opendata.moph.go.th/th/services/summary-table/6966b0664b89805a484d7ac96c6edc48/s_aged9/aa86b13e8cb60cae6c3216b7e3e5f151)
+* **รอบการอัปเดต:** GitHub Actions (`.github/workflows/update-screening.yml`) ดึงข้อมูลทุก **วันที่ 30** ของเดือน (เดือนกุมภาพันธ์ **วันที่ 28**) เวลา 10:00 น. แล้ว commit ไฟล์ข้อมูลเดือนนั้น → Vercel deploy ใหม่อัตโนมัติ
+* **ไฟล์ข้อมูล:**
+  * รายเดือน (ยอดสะสมตั้งแต่ต้นปีงบ): `src/data/screening-snapshots/<ปีงบ>_<YYYY-MM>.json`
+  * รายปี (ยอดสะสมทั้งปีงบ 2568–2569): `src/data/screening-yearly/<ปีงบ>.json`
+* **สั่งดึงเองทันที:** GitHub → Actions → *Update 9-domain screening data (monthly)* → **Run workflow**
+* **รันในเครื่อง:**
+  ```bash
+  node scripts/fetch_screening_snapshot.mjs                       # ดึงข้อมูลเดือนปัจจุบัน
+  node scripts/fetch_screening_snapshot.mjs --yearly --year 2569  # ดึงยอดสะสมทั้งปีงบ
+  ```
+* หากดึงข้อมูลไม่ครบ สคริปต์จะหยุดและไม่บันทึกทับข้อมูลเดิม (กรุงเทพมหานครไม่มีข้อมูลใน HDC)
+
+---
+
 ## 🛠️ เทคโนโลยีที่ใช้ (Tech Stack)
 * **Framework:** React 19 + TypeScript + Vite 6
 * **Styling:** Tailwind CSS v3 + CSS Variables
