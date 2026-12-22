@@ -1,0 +1,52 @@
+name: Update 9-domain screening data (monthly)
+
+# Runs at 10:00 Bangkok time (03:00 UTC) on the 28th–30th of every month.
+# The script itself only fetches on the update day: the 30th, or the 28th in February,
+# so each month gets exactly one snapshot. A push of new data triggers the Vercel deploy.
+on:
+  schedule:
+    - cron: '0 3 28-30 * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Fetch now, even if today is not the update day'
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-screening
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Fetch s_aged9 from MoPH Open Data
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.force }}" = "true" ]; then
+            node scripts/fetch_screening_snapshot.mjs
+          else
+            node scripts/fetch_screening_snapshot.mjs --scheduled
+          fi
+
+      - name: Commit and push new snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/screening-snapshots
+          if git diff --cached --quiet; then
+            echo "No new data."
+            exit 0
+          fi
+          git commit -m "data: 9-domain screening snapshot $(TZ=Asia/Bangkok date +%Y-%m-%d)"
+          git push

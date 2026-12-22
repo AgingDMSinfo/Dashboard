@@ -1,0 +1,44 @@
+@import './globals.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  *, *::before, *::after {
+    font-synthesis: none !important;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html, body {
+    background-color: var(--surface-canvas);
+    color: var(--color-ink-black);
+    font-family: 'Inter', 'Noto Sans Thai', system-ui, sans-serif;
+    font-weight: 400;
+    line-height: 1.5;
+    letter-spacing: normal;
+    font-variant-numeric: tabular-nums;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Inter', 'Noto Sans Thai', system-ui, sans-serif;
+    font-weight: 600 !important;
+    line-height: 1.35;
+    letter-spacing: normal;
+  }
+
+  b, strong {
+    font-weight: 600;
+  }
+
+  /* Don't underline inline links at rest — underlines appear only on hover */
+  a {
+    text-decoration: none;
+  }
+  a:hover {
+    text-decoration: underline;
+  }
+}
