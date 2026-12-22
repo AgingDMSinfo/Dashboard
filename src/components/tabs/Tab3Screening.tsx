@@ -47,6 +47,13 @@ const SNAPSHOTS: ScreeningSnapshot[] = Object.values(
   import.meta.glob('../../data/screening-snapshots/*.json', { eager: true, import: 'default' }) as Record<string, ScreeningSnapshot>
 ).sort((a, b) => b.month.localeCompare(a.month));
 
+// Whole-fiscal-year cumulative data from the same HDC table (finished years), keyed by fiscal year
+const YEARLY_FILES: Record<string, ScreeningSnapshot> = Object.fromEntries(
+  Object.values(
+    import.meta.glob('../../data/screening-yearly/*.json', { eager: true, import: 'default' }) as Record<string, ScreeningSnapshot>
+  ).map(s => [s.fiscal_year, s])
+);
+
 const THAI_MONTHS = ['ม.ค.', 'ก.พ.', 'มี.ค.', 'เม.ย.', 'พ.ค.', 'มิ.ย.', 'ก.ค.', 'ส.ค.', 'ก.ย.', 'ต.ค.', 'พ.ย.', 'ธ.ค.'];
 const thaiDate = (iso: string | null | undefined) => {
   if (!iso) return '';
@@ -58,7 +65,7 @@ const thaiMonth = (ym: string) => {
   return `${THAI_MONTHS[m - 1]} ${y + 543}`;
 };
 const YEARLY = 'YEARLY';
-const SHOWN_FISCAL_YEARS = ['2569', '2570'];
+const SHOWN_FISCAL_YEARS = ['2568', '2569', '2570'];
 
 // The 12 months of a Thai fiscal year (BE), October..September, as YYYY-MM (CE)
 const fiscalMonths = (fiscalYearBE: string) => {
@@ -105,7 +112,7 @@ export const Tab3Screening: React.FC<Tab3ScreeningProps> = ({
   // Fiscal years available: yearly datasets + years that have monthly snapshots (newest first)
   const yearOptions = useMemo(
     () =>
-      Array.from(new Set([...Object.keys(provincesByYearRecord), ...SNAPSHOTS.map(s => s.fiscal_year)]))
+      Array.from(new Set([...Object.keys(provincesByYearRecord), ...Object.keys(YEARLY_FILES), ...SNAPSHOTS.map(s => s.fiscal_year)]))
         .filter(y => SHOWN_FISCAL_YEARS.includes(y))
         .sort()
         .reverse(),
@@ -124,10 +131,14 @@ export const Tab3Screening: React.FC<Tab3ScreeningProps> = ({
     setDataMonth(latest ? latest.month : YEARLY);
   };
 
-  const activeSnapshot = dataMonth === YEARLY ? null : monthOptions.find(s => s.month === dataMonth) || null;
-  const dataAsOfLabel = activeSnapshot
-    ? `ข้อมูลสะสม ณ ${thaiDate(activeSnapshot.snapshot_date)}`
-    : 'ข้อมูลทั้งปีงบประมาณ';
+  const monthlySnapshot = dataMonth === YEARLY ? null : monthOptions.find(s => s.month === dataMonth) || null;
+  // Year-only fiscal years (no monthly data): whole-year cumulative from HDC
+  const yearlyFile = monthlySnapshot ? null : YEARLY_FILES[dataYear] || null;
+  const activeSnapshot = monthlySnapshot || yearlyFile;
+  const isYearOnly = monthOptions.length === 0;
+  const dataAsOfLabel = monthlySnapshot
+    ? `ข้อมูลสะสม ณ ${thaiDate(monthlySnapshot.snapshot_date)}`
+    : 'ข้อมูลสะสมทั้งปีงบประมาณ';
 
   const currentProvinces: ScreeningProvinceData[] = useMemo(() => {
     if (activeSnapshot) return activeSnapshot.provinces;
@@ -433,12 +444,19 @@ export const Tab3Screening: React.FC<Tab3ScreeningProps> = ({
           {/* Month (monthly snapshots: 30th of each month, 28th in February) */}
           <label className="space-y-1 block">
             <span className="text-xs text-[#5f6370] font-medium block">เดือน (ข้อมูลสะสม)</span>
-            <div className={selectBoxClass}>
-              <select value={dataMonth} onChange={(e) => setDataMonth(e.target.value)} className={selectClass} aria-label="เลือกเดือน">
-                {(hasYearly || monthOptions.length === 0) && <option value={YEARLY}>ทั้งปีงบประมาณ</option>}
-                {fiscalMonths(dataYear)
-                  // In a year with monthly data, hide months before the first snapshot (no data can ever exist for them)
-                  .filter(ym => monthOptions.length === 0 || ym >= monthOptions[monthOptions.length - 1].month)
+            <div className={`${selectBoxClass} ${isYearOnly ? 'bg-[#f2f2f3] opacity-70' : ''}`}>
+              <select
+                value={dataMonth}
+                onChange={(e) => setDataMonth(e.target.value)}
+                className={`${selectClass} ${isYearOnly ? 'cursor-not-allowed' : ''}`}
+                aria-label="เลือกเดือน"
+                disabled={isYearOnly}
+                title={isYearOnly ? 'ปีงบประมาณนี้แสดงเป็นยอดสะสมทั้งปี' : undefined}
+              >
+                {isYearOnly && <option value={YEARLY}>สะสมทั้งปีงบประมาณ</option>}
+                {!isYearOnly && fiscalMonths(dataYear)
+                  // Hide months before the first snapshot (no data can ever exist for them)
+                  .filter(ym => ym >= monthOptions[monthOptions.length - 1].month)
                   .map(ym => {
                   const snap = monthOptions.find(s => s.month === ym);
                   const note = snap ? '' : ym > currentMonthKey() ? ` (รออัปเดต ${updateDayLabel(ym)})` : ' (ไม่มีข้อมูล)';

@@ -44,6 +44,9 @@ const DOMAINS = [
 const args = process.argv.slice(2);
 const scheduled = args.includes('--scheduled');
 const yearArgIdx = args.indexOf('--year');
+// --yearly: save a whole-fiscal-year cumulative file (for finished years) to src/data/screening-yearly/<FY>.json
+const yearly = args.includes('--yearly');
+const YEARLY_DIR = join(ROOT, 'src', 'data', 'screening-yearly');
 
 // Today's date in Bangkok
 const bkk = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Bangkok', year: 'numeric', month: '2-digit', day: '2-digit' })
@@ -169,8 +172,9 @@ const snapshot = {
   provinces,
 };
 
-mkdirSync(OUT_DIR, { recursive: true });
-const file = join(OUT_DIR, `${fiscalYear}_${monthKey}.json`);
+const targetDir = yearly ? YEARLY_DIR : OUT_DIR;
+mkdirSync(targetDir, { recursive: true });
+const file = yearly ? join(YEARLY_DIR, `${fiscalYear}.json`) : join(OUT_DIR, `${fiscalYear}_${monthKey}.json`);
 writeFileSync(file, JSON.stringify(snapshot, null, 1) + '\n');
 const nat = provinces.reduce((s, p) => s + p.target, 0);
 console.log(`[ok] wrote ${file} — national target ${nat.toLocaleString()}, HDC processed ${snapshot.hdc_processed}`);
