@@ -177,4 +177,9 @@ mkdirSync(targetDir, { recursive: true });
 const file = yearly ? join(YEARLY_DIR, `${fiscalYear}.json`) : join(OUT_DIR, `${fiscalYear}_${monthKey}.json`);
 writeFileSync(file, JSON.stringify(snapshot, null, 1) + '\n');
 const nat = provinces.reduce((s, p) => s + p.target, 0);
+const natAll9 = provinces.reduce((s, p) => s + p.screened_all_9, 0);
 console.log(`[ok] wrote ${file} — national target ${nat.toLocaleString()}, HDC processed ${snapshot.hdc_processed}`);
+
+// One log row for docs/data-update-log.md (appended by the workflow only when the data file changed)
+const logRow = `| ${bkk} | ${fiscalYear} | ${yearly ? 'ทั้งปีงบ' : monthKey} | ${snapshot.hdc_processed ?? '—'} | ${nat.toLocaleString('en-US')} | ${natAll9.toLocaleString('en-US')} | \`${yearly ? `screening-yearly/${fiscalYear}.json` : `screening-snapshots/${fiscalYear}_${monthKey}.json`}\` | ${process.env.GITHUB_ACTIONS ? 'อัตโนมัติ (GitHub Actions)' : 'ในเครื่อง'} |`;
+writeFileSync(join(ROOT, '.last-update-row.txt'), logRow + '\n');

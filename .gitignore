@@ -30,3 +30,6 @@ scratch/
 # Raw Excel exports are not published
 /data/
 *.xlsx
+
+# Scratch output of the fetch script
+.last-update-row.txt

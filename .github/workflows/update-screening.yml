@@ -48,5 +48,10 @@ jobs:
             echo "No new data."
             exit 0
           fi
+          # Record this update in the log
+          if [ -f .last-update-row.txt ]; then
+            cat .last-update-row.txt >> docs/data-update-log.md
+            git add docs/data-update-log.md
+          fi
           git commit -m "data: 9-domain screening snapshot $(TZ=Asia/Bangkok date +%Y-%m-%d)"
           git push
