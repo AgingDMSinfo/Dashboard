@@ -1,0 +1,6015 @@
+{
+ "fiscal_year": "2570",
+ "month": "2026-12",
+ "snapshot_date": "2026-12-22",
+ "hdc_processed": "2026-12-22",
+ "source": "MoPH Open Data / HDC table s_aged9",
+ "provinces": [
+  {
+   "zone_code": "01",
+   "zone": "เขตสุขภาพที่ 1",
+   "province_code": "50",
+   "province": "เชียงใหม่",
+   "target": 371593,
+   "screened_all_9": 129935,
+   "total_risk_cases": 94479,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 15.9,
+   "top_risk_count": 21173,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 133147,
+     "normal": 115669,
+     "risk": 21173,
+     "risk_pct": 15.9
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 132035,
+     "normal": 124439,
+     "risk": 6327,
+     "risk_pct": 4.79
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 130731,
+     "normal": 121897,
+     "risk": 8834,
+     "risk_pct": 6.76
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 137720,
+     "normal": 129155,
+     "risk": 8565,
+     "risk_pct": 6.22
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 126150,
+     "normal": 118536,
+     "risk": 7614,
+     "risk_pct": 6.04
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 141391,
+     "normal": 139236,
+     "risk": 2155,
+     "risk_pct": 1.52
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 133702,
+     "normal": 119959,
+     "risk": 13743,
+     "risk_pct": 10.28
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 134077,
+     "normal": 114824,
+     "risk": 19253,
+     "risk_pct": 14.36
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 130849,
+     "normal": 123974,
+     "risk": 6815,
+     "risk_pct": 5.21
+    }
+   }
+  },
+  {
+   "zone_code": "01",
+   "zone": "เขตสุขภาพที่ 1",
+   "province_code": "51",
+   "province": "ลำพูน",
+   "target": 115682,
+   "screened_all_9": 55008,
+   "total_risk_cases": 43909,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 17.71,
+   "top_risk_count": 9939,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 56114,
+     "normal": 48483,
+     "risk": 9939,
+     "risk_pct": 17.71
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 56069,
+     "normal": 53269,
+     "risk": 2731,
+     "risk_pct": 4.87
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 56009,
+     "normal": 52008,
+     "risk": 4001,
+     "risk_pct": 7.14
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 56020,
+     "normal": 51955,
+     "risk": 4065,
+     "risk_pct": 7.26
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 55617,
+     "normal": 51725,
+     "risk": 3892,
+     "risk_pct": 7
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 54517,
+     "normal": 53655,
+     "risk": 862,
+     "risk_pct": 1.58
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 56072,
+     "normal": 48963,
+     "risk": 7109,
+     "risk_pct": 12.68
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 56318,
+     "normal": 48085,
+     "risk": 8233,
+     "risk_pct": 14.62
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 55858,
+     "normal": 52716,
+     "risk": 3077,
+     "risk_pct": 5.51
+    }
+   }
+  },
+  {
+   "zone_code": "01",
+   "zone": "เขตสุขภาพที่ 1",
+   "province_code": "52",
+   "province": "ลำปาง",
+   "target": 196350,
+   "screened_all_9": 132093,
+   "total_risk_cases": 73065,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 11.18,
+   "top_risk_count": 15384,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 137565,
+     "normal": 130679,
+     "risk": 15384,
+     "risk_pct": 11.18
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 134692,
+     "normal": 126289,
+     "risk": 4434,
+     "risk_pct": 3.29
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 133776,
+     "normal": 126743,
+     "risk": 7033,
+     "risk_pct": 5.26
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 138455,
+     "normal": 130930,
+     "risk": 7525,
+     "risk_pct": 5.43
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 123513,
+     "normal": 116739,
+     "risk": 6774,
+     "risk_pct": 5.48
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 137755,
+     "normal": 136513,
+     "risk": 1242,
+     "risk_pct": 0.9
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 137919,
+     "normal": 125909,
+     "risk": 12010,
+     "risk_pct": 8.71
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 137865,
+     "normal": 124573,
+     "risk": 13292,
+     "risk_pct": 9.64
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 134428,
+     "normal": 129048,
+     "risk": 5371,
+     "risk_pct": 4
+    }
+   }
+  },
+  {
+   "zone_code": "01",
+   "zone": "เขตสุขภาพที่ 1",
+   "province_code": "54",
+   "province": "แพร่",
+   "target": 119902,
+   "screened_all_9": 76770,
+   "total_risk_cases": 48043,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 15.54,
+   "top_risk_count": 12134,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 78086,
+     "normal": 69763,
+     "risk": 12134,
+     "risk_pct": 15.54
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 77735,
+     "normal": 74466,
+     "risk": 3248,
+     "risk_pct": 4.18
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 77673,
+     "normal": 73741,
+     "risk": 3932,
+     "risk_pct": 5.06
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 79314,
+     "normal": 75491,
+     "risk": 3823,
+     "risk_pct": 4.82
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 78041,
+     "normal": 73810,
+     "risk": 4231,
+     "risk_pct": 5.42
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 75850,
+     "normal": 74888,
+     "risk": 962,
+     "risk_pct": 1.27
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 78062,
+     "normal": 70715,
+     "risk": 7347,
+     "risk_pct": 9.41
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 78055,
+     "normal": 68844,
+     "risk": 9211,
+     "risk_pct": 11.8
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 77522,
+     "normal": 74367,
+     "risk": 3155,
+     "risk_pct": 4.07
+    }
+   }
+  },
+  {
+   "zone_code": "01",
+   "zone": "เขตสุขภาพที่ 1",
+   "province_code": "55",
+   "province": "น่าน",
+   "target": 121579,
+   "screened_all_9": 68618,
+   "total_risk_cases": 50954,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 15.97,
+   "top_risk_count": 11079,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 69362,
+     "normal": 59668,
+     "risk": 11079,
+     "risk_pct": 15.97
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 69144,
+     "normal": 66214,
+     "risk": 2876,
+     "risk_pct": 4.16
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 69255,
+     "normal": 63888,
+     "risk": 5367,
+     "risk_pct": 7.75
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 70061,
+     "normal": 65561,
+     "risk": 4500,
+     "risk_pct": 6.42
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 69231,
+     "normal": 64167,
+     "risk": 5064,
+     "risk_pct": 7.31
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 72632,
+     "normal": 71638,
+     "risk": 994,
+     "risk_pct": 1.37
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 69352,
+     "normal": 61737,
+     "risk": 7615,
+     "risk_pct": 10.98
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 69550,
+     "normal": 59445,
+     "risk": 10105,
+     "risk_pct": 14.53
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 69113,
+     "normal": 65758,
+     "risk": 3354,
+     "risk_pct": 4.85
+    }
+   }
+  },
+  {
+   "zone_code": "01",
+   "zone": "เขตสุขภาพที่ 1",
+   "province_code": "56",
+   "province": "พะเยา",
+   "target": 123396,
+   "screened_all_9": 74942,
+   "total_risk_cases": 48511,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 14.17,
+   "top_risk_count": 10701,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 75497,
+     "normal": 65795,
+     "risk": 10701,
+     "risk_pct": 14.17
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 75451,
+     "normal": 72322,
+     "risk": 3123,
+     "risk_pct": 4.14
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 75014,
+     "normal": 70337,
+     "risk": 4677,
+     "risk_pct": 6.23
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 76126,
+     "normal": 71502,
+     "risk": 4624,
+     "risk_pct": 6.07
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 75276,
+     "normal": 71307,
+     "risk": 3969,
+     "risk_pct": 5.27
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 76796,
+     "normal": 75836,
+     "risk": 960,
+     "risk_pct": 1.25
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 75511,
+     "normal": 68879,
+     "risk": 6632,
+     "risk_pct": 8.78
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 75507,
+     "normal": 64922,
+     "risk": 10585,
+     "risk_pct": 14.02
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 75209,
+     "normal": 71969,
+     "risk": 3240,
+     "risk_pct": 4.31
+    }
+   }
+  },
+  {
+   "zone_code": "01",
+   "zone": "เขตสุขภาพที่ 1",
+   "province_code": "57",
+   "province": "เชียงราย",
+   "target": 273349,
+   "screened_all_9": 109442,
+   "total_risk_cases": 60137,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 12.2,
+   "top_risk_count": 14207,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 116475,
+     "normal": 108142,
+     "risk": 14207,
+     "risk_pct": 12.2
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 115630,
+     "normal": 110074,
+     "risk": 3686,
+     "risk_pct": 3.19
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 114989,
+     "normal": 109387,
+     "risk": 5602,
+     "risk_pct": 4.87
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 116554,
+     "normal": 111561,
+     "risk": 4993,
+     "risk_pct": 4.28
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 113157,
+     "normal": 108118,
+     "risk": 5039,
+     "risk_pct": 4.45
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 117700,
+     "normal": 116428,
+     "risk": 1272,
+     "risk_pct": 1.08
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 119399,
+     "normal": 110833,
+     "risk": 8566,
+     "risk_pct": 7.17
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 117678,
+     "normal": 104838,
+     "risk": 12840,
+     "risk_pct": 10.91
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 115593,
+     "normal": 111604,
+     "risk": 3932,
+     "risk_pct": 3.4
+    }
+   }
+  },
+  {
+   "zone_code": "01",
+   "zone": "เขตสุขภาพที่ 1",
+   "province_code": "58",
+   "province": "แม่ฮ่องสอน",
+   "target": 38295,
+   "screened_all_9": 13173,
+   "total_risk_cases": 7924,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 13.8,
+   "top_risk_count": 2005,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 14532,
+     "normal": 13398,
+     "risk": 2005,
+     "risk_pct": 13.8
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 14108,
+     "normal": 13442,
+     "risk": 562,
+     "risk_pct": 3.98
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 13481,
+     "normal": 12766,
+     "risk": 715,
+     "risk_pct": 5.3
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 14479,
+     "normal": 13761,
+     "risk": 718,
+     "risk_pct": 4.96
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 13393,
+     "normal": 12685,
+     "risk": 708,
+     "risk_pct": 5.29
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 15681,
+     "normal": 15478,
+     "risk": 203,
+     "risk_pct": 1.29
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 14296,
+     "normal": 13224,
+     "risk": 1072,
+     "risk_pct": 7.5
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 14415,
+     "normal": 12994,
+     "risk": 1421,
+     "risk_pct": 9.86
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 13851,
+     "normal": 13140,
+     "risk": 520,
+     "risk_pct": 3.75
+    }
+   }
+  },
+  {
+   "zone_code": "02",
+   "zone": "เขตสุขภาพที่ 2",
+   "province_code": "53",
+   "province": "อุตรดิตถ์",
+   "target": 108523,
+   "screened_all_9": 57617,
+   "total_risk_cases": 38294,
+   "top_risk_key": "oral",
+   "top_risk_name": "สุขภาพช่องปาก",
+   "top_risk_pct": 14.13,
+   "top_risk_count": 8607,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 59197,
+     "normal": 53183,
+     "risk": 8150,
+     "risk_pct": 13.77
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 58647,
+     "normal": 54956,
+     "risk": 2684,
+     "risk_pct": 4.58
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 58461,
+     "normal": 55228,
+     "risk": 3233,
+     "risk_pct": 5.53
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 61493,
+     "normal": 58151,
+     "risk": 3342,
+     "risk_pct": 5.43
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 55626,
+     "normal": 52318,
+     "risk": 3308,
+     "risk_pct": 5.95
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 65998,
+     "normal": 65291,
+     "risk": 707,
+     "risk_pct": 1.07
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 59147,
+     "normal": 53211,
+     "risk": 5936,
+     "risk_pct": 10.04
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 60932,
+     "normal": 52325,
+     "risk": 8607,
+     "risk_pct": 14.13
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 58135,
+     "normal": 55801,
+     "risk": 2327,
+     "risk_pct": 4
+    }
+   }
+  },
+  {
+   "zone_code": "02",
+   "zone": "เขตสุขภาพที่ 2",
+   "province_code": "63",
+   "province": "ตาก",
+   "target": 87795,
+   "screened_all_9": 48355,
+   "total_risk_cases": 33102,
+   "top_risk_key": "oral",
+   "top_risk_name": "สุขภาพช่องปาก",
+   "top_risk_pct": 15.19,
+   "top_risk_count": 7490,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 49043,
+     "normal": 44354,
+     "risk": 7090,
+     "risk_pct": 14.46
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 48661,
+     "normal": 45490,
+     "risk": 2164,
+     "risk_pct": 4.45
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 48630,
+     "normal": 45468,
+     "risk": 3162,
+     "risk_pct": 6.5
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 49773,
+     "normal": 46997,
+     "risk": 2776,
+     "risk_pct": 5.58
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 47079,
+     "normal": 44204,
+     "risk": 2875,
+     "risk_pct": 6.11
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 53978,
+     "normal": 53353,
+     "risk": 625,
+     "risk_pct": 1.16
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 48804,
+     "normal": 44067,
+     "risk": 4737,
+     "risk_pct": 9.71
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 49311,
+     "normal": 41821,
+     "risk": 7490,
+     "risk_pct": 15.19
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 48837,
+     "normal": 46614,
+     "risk": 2183,
+     "risk_pct": 4.47
+    }
+   }
+  },
+  {
+   "zone_code": "02",
+   "zone": "เขตสุขภาพที่ 2",
+   "province_code": "64",
+   "province": "สุโขทัย",
+   "target": 131021,
+   "screened_all_9": 92044,
+   "total_risk_cases": 39737,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 9.6,
+   "top_risk_count": 8964,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 93388,
+     "normal": 88298,
+     "risk": 8964,
+     "risk_pct": 9.6
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 92348,
+     "normal": 87000,
+     "risk": 2629,
+     "risk_pct": 2.85
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 92507,
+     "normal": 88548,
+     "risk": 3959,
+     "risk_pct": 4.28
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 94206,
+     "normal": 89498,
+     "risk": 4708,
+     "risk_pct": 5
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 91264,
+     "normal": 87795,
+     "risk": 3469,
+     "risk_pct": 3.8
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 96320,
+     "normal": 95593,
+     "risk": 727,
+     "risk_pct": 0.75
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 93385,
+     "normal": 87058,
+     "risk": 6327,
+     "risk_pct": 6.78
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 93282,
+     "normal": 86883,
+     "risk": 6399,
+     "risk_pct": 6.86
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 92399,
+     "normal": 89832,
+     "risk": 2555,
+     "risk_pct": 2.77
+    }
+   }
+  },
+  {
+   "zone_code": "02",
+   "zone": "เขตสุขภาพที่ 2",
+   "province_code": "65",
+   "province": "พิษณุโลก",
+   "target": 187071,
+   "screened_all_9": 88275,
+   "total_risk_cases": 48032,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 11.82,
+   "top_risk_count": 10727,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 90735,
+     "normal": 83299,
+     "risk": 10727,
+     "risk_pct": 11.82
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 90257,
+     "normal": 86254,
+     "risk": 3519,
+     "risk_pct": 3.9
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 89771,
+     "normal": 85701,
+     "risk": 4070,
+     "risk_pct": 4.53
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 91020,
+     "normal": 85766,
+     "risk": 5254,
+     "risk_pct": 5.77
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 90203,
+     "normal": 85604,
+     "risk": 4599,
+     "risk_pct": 5.1
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 93462,
+     "normal": 92296,
+     "risk": 1166,
+     "risk_pct": 1.25
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 90352,
+     "normal": 82578,
+     "risk": 7774,
+     "risk_pct": 8.6
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 89864,
+     "normal": 82096,
+     "risk": 7768,
+     "risk_pct": 8.64
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 90122,
+     "normal": 86967,
+     "risk": 3155,
+     "risk_pct": 3.5
+    }
+   }
+  },
+  {
+   "zone_code": "02",
+   "zone": "เขตสุขภาพที่ 2",
+   "province_code": "67",
+   "province": "เพชรบูรณ์",
+   "target": 187079,
+   "screened_all_9": 95319,
+   "total_risk_cases": 64971,
+   "top_risk_key": "oral",
+   "top_risk_name": "สุขภาพช่องปาก",
+   "top_risk_pct": 13.65,
+   "top_risk_count": 13271,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 97674,
+     "normal": 88066,
+     "risk": 13101,
+     "risk_pct": 13.41
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 96530,
+     "normal": 90544,
+     "risk": 4655,
+     "risk_pct": 4.82
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 95989,
+     "normal": 90246,
+     "risk": 5743,
+     "risk_pct": 5.98
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 99824,
+     "normal": 93475,
+     "risk": 6349,
+     "risk_pct": 6.36
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 92074,
+     "normal": 86425,
+     "risk": 5649,
+     "risk_pct": 6.14
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 106621,
+     "normal": 105080,
+     "risk": 1541,
+     "risk_pct": 1.45
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 97205,
+     "normal": 87441,
+     "risk": 9764,
+     "risk_pct": 10.04
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 97229,
+     "normal": 83958,
+     "risk": 13271,
+     "risk_pct": 13.65
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 95992,
+     "normal": 91094,
+     "risk": 4898,
+     "risk_pct": 5.1
+    }
+   }
+  },
+  {
+   "zone_code": "03",
+   "zone": "เขตสุขภาพที่ 3",
+   "province_code": "18",
+   "province": "ชัยนาท",
+   "target": 77355,
+   "screened_all_9": 53160,
+   "total_risk_cases": 37332,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 14.45,
+   "top_risk_count": 7749,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 53630,
+     "normal": 46716,
+     "risk": 7749,
+     "risk_pct": 14.45
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 53611,
+     "normal": 50852,
+     "risk": 2743,
+     "risk_pct": 5.12
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 53187,
+     "normal": 49795,
+     "risk": 3392,
+     "risk_pct": 6.38
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 54450,
+     "normal": 50885,
+     "risk": 3565,
+     "risk_pct": 6.55
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 53558,
+     "normal": 50263,
+     "risk": 3295,
+     "risk_pct": 6.15
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 55696,
+     "normal": 54842,
+     "risk": 854,
+     "risk_pct": 1.53
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 53630,
+     "normal": 46984,
+     "risk": 6646,
+     "risk_pct": 12.39
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 53639,
+     "normal": 46989,
+     "risk": 6650,
+     "risk_pct": 12.4
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 53172,
+     "normal": 50734,
+     "risk": 2438,
+     "risk_pct": 4.59
+    }
+   }
+  },
+  {
+   "zone_code": "03",
+   "zone": "เขตสุขภาพที่ 3",
+   "province_code": "60",
+   "province": "นครสวรรค์",
+   "target": 223431,
+   "screened_all_9": 79379,
+   "total_risk_cases": 44573,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 10.25,
+   "top_risk_count": 8661,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 84486,
+     "normal": 77387,
+     "risk": 8661,
+     "risk_pct": 10.25
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 82240,
+     "normal": 77733,
+     "risk": 3421,
+     "risk_pct": 4.16
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 79854,
+     "normal": 76024,
+     "risk": 3830,
+     "risk_pct": 4.8
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 85277,
+     "normal": 80242,
+     "risk": 5035,
+     "risk_pct": 5.9
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 81808,
+     "normal": 77779,
+     "risk": 4029,
+     "risk_pct": 4.92
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 95534,
+     "normal": 94487,
+     "risk": 1047,
+     "risk_pct": 1.1
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 84803,
+     "normal": 77742,
+     "risk": 7061,
+     "risk_pct": 8.33
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 84874,
+     "normal": 76535,
+     "risk": 8339,
+     "risk_pct": 9.83
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 79890,
+     "normal": 76736,
+     "risk": 3150,
+     "risk_pct": 3.94
+    }
+   }
+  },
+  {
+   "zone_code": "03",
+   "zone": "เขตสุขภาพที่ 3",
+   "province_code": "61",
+   "province": "อุทัยธานี",
+   "target": 72127,
+   "screened_all_9": 34353,
+   "total_risk_cases": 25630,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 15.93,
+   "top_risk_count": 5638,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 35396,
+     "normal": 30889,
+     "risk": 5638,
+     "risk_pct": 15.93
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 34779,
+     "normal": 32784,
+     "risk": 1994,
+     "risk_pct": 5.73
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 34612,
+     "normal": 32448,
+     "risk": 2164,
+     "risk_pct": 6.25
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 35743,
+     "normal": 33086,
+     "risk": 2657,
+     "risk_pct": 7.43
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 35260,
+     "normal": 32961,
+     "risk": 2299,
+     "risk_pct": 6.52
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 37455,
+     "normal": 36790,
+     "risk": 665,
+     "risk_pct": 1.78
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 35353,
+     "normal": 31036,
+     "risk": 4317,
+     "risk_pct": 12.21
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 35620,
+     "normal": 31557,
+     "risk": 4063,
+     "risk_pct": 11.41
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 34623,
+     "normal": 32788,
+     "risk": 1833,
+     "risk_pct": 5.29
+    }
+   }
+  },
+  {
+   "zone_code": "03",
+   "zone": "เขตสุขภาพที่ 3",
+   "province_code": "62",
+   "province": "กำแพงเพชร",
+   "target": 144228,
+   "screened_all_9": 55953,
+   "total_risk_cases": 31464,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 12.15,
+   "top_risk_count": 6998,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 57577,
+     "normal": 51951,
+     "risk": 6998,
+     "risk_pct": 12.15
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 56543,
+     "normal": 53790,
+     "risk": 2316,
+     "risk_pct": 4.1
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 56781,
+     "normal": 54169,
+     "risk": 2612,
+     "risk_pct": 4.6
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 57713,
+     "normal": 54357,
+     "risk": 3356,
+     "risk_pct": 5.81
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 57413,
+     "normal": 54730,
+     "risk": 2683,
+     "risk_pct": 4.67
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 60211,
+     "normal": 59551,
+     "risk": 660,
+     "risk_pct": 1.1
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 57602,
+     "normal": 52779,
+     "risk": 4823,
+     "risk_pct": 8.37
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 57869,
+     "normal": 52091,
+     "risk": 5778,
+     "risk_pct": 9.98
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 56931,
+     "normal": 54693,
+     "risk": 2238,
+     "risk_pct": 3.93
+    }
+   }
+  },
+  {
+   "zone_code": "03",
+   "zone": "เขตสุขภาพที่ 3",
+   "province_code": "66",
+   "province": "พิจิตร",
+   "target": 117170,
+   "screened_all_9": 49796,
+   "total_risk_cases": 35754,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 14.53,
+   "top_risk_count": 7423,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 51096,
+     "normal": 44826,
+     "risk": 7423,
+     "risk_pct": 14.53
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 51009,
+     "normal": 47976,
+     "risk": 2768,
+     "risk_pct": 5.43
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 50557,
+     "normal": 47483,
+     "risk": 3074,
+     "risk_pct": 6.08
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 51760,
+     "normal": 47867,
+     "risk": 3893,
+     "risk_pct": 7.52
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 51317,
+     "normal": 47788,
+     "risk": 3529,
+     "risk_pct": 6.88
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 53068,
+     "normal": 52204,
+     "risk": 864,
+     "risk_pct": 1.63
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 51403,
+     "normal": 45545,
+     "risk": 5858,
+     "risk_pct": 11.4
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 52259,
+     "normal": 46346,
+     "risk": 5913,
+     "risk_pct": 11.31
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 50374,
+     "normal": 47936,
+     "risk": 2432,
+     "risk_pct": 4.83
+    }
+   }
+  },
+  {
+   "zone_code": "04",
+   "zone": "เขตสุขภาพที่ 4",
+   "province_code": "12",
+   "province": "นนทบุรี",
+   "target": 293692,
+   "screened_all_9": 24716,
+   "total_risk_cases": 13401,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 11.01,
+   "top_risk_count": 2986,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 27121,
+     "normal": 24467,
+     "risk": 2986,
+     "risk_pct": 11.01
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 26715,
+     "normal": 24889,
+     "risk": 1346,
+     "risk_pct": 5.04
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 25878,
+     "normal": 24730,
+     "risk": 1148,
+     "risk_pct": 4.44
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 27860,
+     "normal": 26183,
+     "risk": 1677,
+     "risk_pct": 6.02
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 25517,
+     "normal": 24510,
+     "risk": 1007,
+     "risk_pct": 3.95
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 28977,
+     "normal": 28535,
+     "risk": 442,
+     "risk_pct": 1.53
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 27003,
+     "normal": 25134,
+     "risk": 1869,
+     "risk_pct": 6.92
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 26429,
+     "normal": 24415,
+     "risk": 2014,
+     "risk_pct": 7.62
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 26358,
+     "normal": 25438,
+     "risk": 912,
+     "risk_pct": 3.46
+    }
+   }
+  },
+  {
+   "zone_code": "04",
+   "zone": "เขตสุขภาพที่ 4",
+   "province_code": "13",
+   "province": "ปทุมธานี",
+   "target": 186731,
+   "screened_all_9": 30077,
+   "total_risk_cases": 19469,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 14.08,
+   "top_risk_count": 4447,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 31573,
+     "normal": 27827,
+     "risk": 4447,
+     "risk_pct": 14.08
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 31421,
+     "normal": 29271,
+     "risk": 1824,
+     "risk_pct": 5.81
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 30654,
+     "normal": 29126,
+     "risk": 1528,
+     "risk_pct": 4.98
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 32047,
+     "normal": 30319,
+     "risk": 1728,
+     "risk_pct": 5.39
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 30594,
+     "normal": 28828,
+     "risk": 1766,
+     "risk_pct": 5.77
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 32330,
+     "normal": 31788,
+     "risk": 542,
+     "risk_pct": 1.68
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 31824,
+     "normal": 28879,
+     "risk": 2945,
+     "risk_pct": 9.25
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 31418,
+     "normal": 28123,
+     "risk": 3295,
+     "risk_pct": 10.49
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 31422,
+     "normal": 30026,
+     "risk": 1394,
+     "risk_pct": 4.44
+    }
+   }
+  },
+  {
+   "zone_code": "04",
+   "zone": "เขตสุขภาพที่ 4",
+   "province_code": "14",
+   "province": "พระนครศรีอยุธยา",
+   "target": 171386,
+   "screened_all_9": 59301,
+   "total_risk_cases": 33265,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 12.63,
+   "top_risk_count": 7524,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 59587,
+     "normal": 52893,
+     "risk": 7524,
+     "risk_pct": 12.63
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 59585,
+     "normal": 56615,
+     "risk": 2641,
+     "risk_pct": 4.43
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 59573,
+     "normal": 56980,
+     "risk": 2593,
+     "risk_pct": 4.35
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 61043,
+     "normal": 57195,
+     "risk": 3848,
+     "risk_pct": 6.3
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 59449,
+     "normal": 56701,
+     "risk": 2748,
+     "risk_pct": 4.62
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 59865,
+     "normal": 58993,
+     "risk": 872,
+     "risk_pct": 1.46
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 59539,
+     "normal": 53948,
+     "risk": 5591,
+     "risk_pct": 9.39
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 59744,
+     "normal": 54430,
+     "risk": 5314,
+     "risk_pct": 8.89
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 59357,
+     "normal": 57223,
+     "risk": 2134,
+     "risk_pct": 3.6
+    }
+   }
+  },
+  {
+   "zone_code": "04",
+   "zone": "เขตสุขภาพที่ 4",
+   "province_code": "15",
+   "province": "อ่างทอง",
+   "target": 64984,
+   "screened_all_9": 38059,
+   "total_risk_cases": 22009,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 12.5,
+   "top_risk_count": 4809,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 38486,
+     "normal": 34566,
+     "risk": 4809,
+     "risk_pct": 12.5
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 38476,
+     "normal": 36543,
+     "risk": 1709,
+     "risk_pct": 4.44
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 38489,
+     "normal": 36806,
+     "risk": 1683,
+     "risk_pct": 4.37
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 44430,
+     "normal": 42022,
+     "risk": 2408,
+     "risk_pct": 5.42
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 38174,
+     "normal": 35927,
+     "risk": 2247,
+     "risk_pct": 5.89
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 39584,
+     "normal": 39104,
+     "risk": 480,
+     "risk_pct": 1.21
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 38462,
+     "normal": 34401,
+     "risk": 4061,
+     "risk_pct": 10.56
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 38683,
+     "normal": 35290,
+     "risk": 3393,
+     "risk_pct": 8.77
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 38483,
+     "normal": 37263,
+     "risk": 1219,
+     "risk_pct": 3.17
+    }
+   }
+  },
+  {
+   "zone_code": "04",
+   "zone": "เขตสุขภาพที่ 4",
+   "province_code": "16",
+   "province": "ลพบุรี",
+   "target": 145394,
+   "screened_all_9": 72789,
+   "total_risk_cases": 41362,
+   "top_risk_key": "oral",
+   "top_risk_name": "สุขภาพช่องปาก",
+   "top_risk_pct": 11.45,
+   "top_risk_count": 8639,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 75468,
+     "normal": 68921,
+     "risk": 8000,
+     "risk_pct": 10.6
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 73545,
+     "normal": 70501,
+     "risk": 3006,
+     "risk_pct": 4.09
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 73047,
+     "normal": 69828,
+     "risk": 3219,
+     "risk_pct": 4.41
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 77742,
+     "normal": 73505,
+     "risk": 4237,
+     "risk_pct": 5.45
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 73607,
+     "normal": 69246,
+     "risk": 4361,
+     "risk_pct": 5.92
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 79159,
+     "normal": 78350,
+     "risk": 809,
+     "risk_pct": 1.02
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 73274,
+     "normal": 66655,
+     "risk": 6619,
+     "risk_pct": 9.03
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 75456,
+     "normal": 66817,
+     "risk": 8639,
+     "risk_pct": 11.45
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 73250,
+     "normal": 70773,
+     "risk": 2472,
+     "risk_pct": 3.37
+    }
+   }
+  },
+  {
+   "zone_code": "04",
+   "zone": "เขตสุขภาพที่ 4",
+   "province_code": "17",
+   "province": "สิงห์บุรี",
+   "target": 54039,
+   "screened_all_9": 20690,
+   "total_risk_cases": 17010,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 16.57,
+   "top_risk_count": 3442,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 20769,
+     "normal": 17554,
+     "risk": 3442,
+     "risk_pct": 16.57
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 20774,
+     "normal": 19556,
+     "risk": 1218,
+     "risk_pct": 5.86
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 20747,
+     "normal": 19343,
+     "risk": 1404,
+     "risk_pct": 6.77
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 23915,
+     "normal": 22304,
+     "risk": 1611,
+     "risk_pct": 6.74
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 20740,
+     "normal": 18842,
+     "risk": 1898,
+     "risk_pct": 9.15
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 21572,
+     "normal": 21060,
+     "risk": 512,
+     "risk_pct": 2.37
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 20749,
+     "normal": 17664,
+     "risk": 3085,
+     "risk_pct": 14.87
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 20759,
+     "normal": 17979,
+     "risk": 2780,
+     "risk_pct": 13.39
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 20743,
+     "normal": 19683,
+     "risk": 1060,
+     "risk_pct": 5.11
+    }
+   }
+  },
+  {
+   "zone_code": "04",
+   "zone": "เขตสุขภาพที่ 4",
+   "province_code": "19",
+   "province": "สระบุรี",
+   "target": 133294,
+   "screened_all_9": 41208,
+   "total_risk_cases": 33061,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 16.63,
+   "top_risk_count": 6885,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 41394,
+     "normal": 34730,
+     "risk": 6885,
+     "risk_pct": 16.63
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 41287,
+     "normal": 38828,
+     "risk": 2458,
+     "risk_pct": 5.95
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 41285,
+     "normal": 38282,
+     "risk": 3003,
+     "risk_pct": 7.27
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 42582,
+     "normal": 39540,
+     "risk": 3042,
+     "risk_pct": 7.14
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 41351,
+     "normal": 37922,
+     "risk": 3429,
+     "risk_pct": 8.29
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 42924,
+     "normal": 42060,
+     "risk": 864,
+     "risk_pct": 2.01
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 41352,
+     "normal": 35762,
+     "risk": 5590,
+     "risk_pct": 13.52
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 41441,
+     "normal": 35979,
+     "risk": 5462,
+     "risk_pct": 13.18
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 41283,
+     "normal": 38955,
+     "risk": 2328,
+     "risk_pct": 5.64
+    }
+   }
+  },
+  {
+   "zone_code": "04",
+   "zone": "เขตสุขภาพที่ 4",
+   "province_code": "26",
+   "province": "นครนายก",
+   "target": 54700,
+   "screened_all_9": 19612,
+   "total_risk_cases": 16563,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 17.36,
+   "top_risk_count": 3413,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 19664,
+     "normal": 16487,
+     "risk": 3413,
+     "risk_pct": 17.36
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 19660,
+     "normal": 18389,
+     "risk": 1266,
+     "risk_pct": 6.44
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 19662,
+     "normal": 18280,
+     "risk": 1382,
+     "risk_pct": 7.03
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 20569,
+     "normal": 19113,
+     "risk": 1456,
+     "risk_pct": 7.08
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 19655,
+     "normal": 17982,
+     "risk": 1673,
+     "risk_pct": 8.51
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 19894,
+     "normal": 19452,
+     "risk": 442,
+     "risk_pct": 2.22
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 19647,
+     "normal": 17032,
+     "risk": 2615,
+     "risk_pct": 13.31
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 19782,
+     "normal": 16713,
+     "risk": 3069,
+     "risk_pct": 15.51
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 19684,
+     "normal": 18437,
+     "risk": 1247,
+     "risk_pct": 6.34
+    }
+   }
+  },
+  {
+   "zone_code": "05",
+   "zone": "เขตสุขภาพที่ 5",
+   "province_code": "70",
+   "province": "ราชบุรี",
+   "target": 191207,
+   "screened_all_9": 45275,
+   "total_risk_cases": 26762,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 11.87,
+   "top_risk_count": 5667,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 47755,
+     "normal": 42758,
+     "risk": 5667,
+     "risk_pct": 11.87
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 45823,
+     "normal": 43448,
+     "risk": 2270,
+     "risk_pct": 4.95
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 45697,
+     "normal": 43238,
+     "risk": 2459,
+     "risk_pct": 5.38
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 47806,
+     "normal": 44847,
+     "risk": 2959,
+     "risk_pct": 6.19
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 44636,
+     "normal": 42369,
+     "risk": 2267,
+     "risk_pct": 5.08
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 49815,
+     "normal": 49028,
+     "risk": 787,
+     "risk_pct": 1.58
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 47532,
+     "normal": 43452,
+     "risk": 4080,
+     "risk_pct": 8.58
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 47624,
+     "normal": 43268,
+     "risk": 4356,
+     "risk_pct": 9.15
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 46016,
+     "normal": 44099,
+     "risk": 1917,
+     "risk_pct": 4.17
+    }
+   }
+  },
+  {
+   "zone_code": "05",
+   "zone": "เขตสุขภาพที่ 5",
+   "province_code": "71",
+   "province": "กาญจนบุรี",
+   "target": 154973,
+   "screened_all_9": 42816,
+   "total_risk_cases": 32594,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 17.38,
+   "top_risk_count": 7650,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 44016,
+     "normal": 36851,
+     "risk": 7650,
+     "risk_pct": 17.38
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 44001,
+     "normal": 39906,
+     "risk": 2529,
+     "risk_pct": 5.75
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 42866,
+     "normal": 40094,
+     "risk": 2772,
+     "risk_pct": 6.47
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 44255,
+     "normal": 41428,
+     "risk": 2827,
+     "risk_pct": 6.39
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 43510,
+     "normal": 41127,
+     "risk": 2383,
+     "risk_pct": 5.48
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 44305,
+     "normal": 43466,
+     "risk": 839,
+     "risk_pct": 1.89
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 43983,
+     "normal": 39275,
+     "risk": 4708,
+     "risk_pct": 10.7
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 43974,
+     "normal": 37610,
+     "risk": 6364,
+     "risk_pct": 14.47
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 42859,
+     "normal": 40337,
+     "risk": 2522,
+     "risk_pct": 5.88
+    }
+   }
+  },
+  {
+   "zone_code": "05",
+   "zone": "เขตสุขภาพที่ 5",
+   "province_code": "72",
+   "province": "สุพรรณบุรี",
+   "target": 187175,
+   "screened_all_9": 108357,
+   "total_risk_cases": 69910,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 14.81,
+   "top_risk_count": 16390,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 110687,
+     "normal": 99199,
+     "risk": 16390,
+     "risk_pct": 14.81
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 110452,
+     "normal": 104517,
+     "risk": 5430,
+     "risk_pct": 4.92
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 109877,
+     "normal": 104268,
+     "risk": 5609,
+     "risk_pct": 5.1
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 113521,
+     "normal": 106634,
+     "risk": 6887,
+     "risk_pct": 6.07
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 109169,
+     "normal": 102682,
+     "risk": 6487,
+     "risk_pct": 5.94
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 104725,
+     "normal": 103204,
+     "risk": 1521,
+     "risk_pct": 1.45
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 110542,
+     "normal": 99637,
+     "risk": 10905,
+     "risk_pct": 9.87
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 110524,
+     "normal": 98271,
+     "risk": 12253,
+     "risk_pct": 11.09
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 110313,
+     "normal": 105881,
+     "risk": 4428,
+     "risk_pct": 4.01
+    }
+   }
+  },
+  {
+   "zone_code": "05",
+   "zone": "เขตสุขภาพที่ 5",
+   "province_code": "73",
+   "province": "นครปฐม",
+   "target": 206243,
+   "screened_all_9": 51586,
+   "total_risk_cases": 21194,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 8.9,
+   "top_risk_count": 5207,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 58512,
+     "normal": 54859,
+     "risk": 5207,
+     "risk_pct": 8.9
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 56325,
+     "normal": 44421,
+     "risk": 1541,
+     "risk_pct": 2.74
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 53207,
+     "normal": 51586,
+     "risk": 1621,
+     "risk_pct": 3.05
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 59706,
+     "normal": 57579,
+     "risk": 2127,
+     "risk_pct": 3.56
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 58501,
+     "normal": 56390,
+     "risk": 2111,
+     "risk_pct": 3.61
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 58675,
+     "normal": 58090,
+     "risk": 585,
+     "risk_pct": 1
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 58334,
+     "normal": 55126,
+     "risk": 3208,
+     "risk_pct": 5.5
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 58320,
+     "normal": 54738,
+     "risk": 3582,
+     "risk_pct": 6.14
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 52048,
+     "normal": 50823,
+     "risk": 1212,
+     "risk_pct": 2.33
+    }
+   }
+  },
+  {
+   "zone_code": "05",
+   "zone": "เขตสุขภาพที่ 5",
+   "province_code": "74",
+   "province": "สมุทรสาคร",
+   "target": 109025,
+   "screened_all_9": 15993,
+   "total_risk_cases": 8596,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 11.66,
+   "top_risk_count": 1917,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 16447,
+     "normal": 14958,
+     "risk": 1917,
+     "risk_pct": 11.66
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 16431,
+     "normal": 14742,
+     "risk": 789,
+     "risk_pct": 4.8
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 16353,
+     "normal": 15588,
+     "risk": 765,
+     "risk_pct": 4.68
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 16525,
+     "normal": 15515,
+     "risk": 1010,
+     "risk_pct": 6.11
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 15504,
+     "normal": 14868,
+     "risk": 636,
+     "risk_pct": 4.1
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 16400,
+     "normal": 16141,
+     "risk": 259,
+     "risk_pct": 1.58
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 16215,
+     "normal": 14958,
+     "risk": 1257,
+     "risk_pct": 7.75
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 16404,
+     "normal": 15032,
+     "risk": 1372,
+     "risk_pct": 8.36
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 16323,
+     "normal": 15732,
+     "risk": 591,
+     "risk_pct": 3.62
+    }
+   }
+  },
+  {
+   "zone_code": "05",
+   "zone": "เขตสุขภาพที่ 5",
+   "province_code": "75",
+   "province": "สมุทรสงคราม",
+   "target": 45512,
+   "screened_all_9": 16969,
+   "total_risk_cases": 6078,
+   "top_risk_key": "hearing",
+   "top_risk_name": "การได้ยิน",
+   "top_risk_pct": 8.18,
+   "top_risk_count": 1484,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 18747,
+     "normal": 18059,
+     "risk": 956,
+     "risk_pct": 5.1
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 17964,
+     "normal": 17536,
+     "risk": 427,
+     "risk_pct": 2.38
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 18131,
+     "normal": 16647,
+     "risk": 1484,
+     "risk_pct": 8.18
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 19985,
+     "normal": 19235,
+     "risk": 750,
+     "risk_pct": 3.75
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 14187,
+     "normal": 13707,
+     "risk": 480,
+     "risk_pct": 3.38
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 19389,
+     "normal": 19284,
+     "risk": 105,
+     "risk_pct": 0.54
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 18677,
+     "normal": 17869,
+     "risk": 808,
+     "risk_pct": 4.33
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 18776,
+     "normal": 18052,
+     "risk": 724,
+     "risk_pct": 3.86
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 17223,
+     "normal": 16865,
+     "risk": 344,
+     "risk_pct": 2
+    }
+   }
+  },
+  {
+   "zone_code": "05",
+   "zone": "เขตสุขภาพที่ 5",
+   "province_code": "76",
+   "province": "เพชรบุรี",
+   "target": 112133,
+   "screened_all_9": 37009,
+   "total_risk_cases": 14028,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 8.65,
+   "top_risk_count": 3350,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 38723,
+     "normal": 36061,
+     "risk": 3350,
+     "risk_pct": 8.65
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 37588,
+     "normal": 36116,
+     "risk": 1038,
+     "risk_pct": 2.76
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 38069,
+     "normal": 36882,
+     "risk": 1187,
+     "risk_pct": 3.12
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 38854,
+     "normal": 37100,
+     "risk": 1754,
+     "risk_pct": 4.51
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 35495,
+     "normal": 34692,
+     "risk": 803,
+     "risk_pct": 2.26
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 38043,
+     "normal": 37670,
+     "risk": 373,
+     "risk_pct": 0.98
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 38652,
+     "normal": 36065,
+     "risk": 2587,
+     "risk_pct": 6.69
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 39186,
+     "normal": 37108,
+     "risk": 2078,
+     "risk_pct": 5.3
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 38321,
+     "normal": 37459,
+     "risk": 858,
+     "risk_pct": 2.24
+    }
+   }
+  },
+  {
+   "zone_code": "05",
+   "zone": "เขตสุขภาพที่ 5",
+   "province_code": "77",
+   "province": "ประจวบคีรีขันธ์",
+   "target": 99001,
+   "screened_all_9": 32605,
+   "total_risk_cases": 12930,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 9.62,
+   "top_risk_count": 3168,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 32938,
+     "normal": 30889,
+     "risk": 3168,
+     "risk_pct": 9.62
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 32803,
+     "normal": 31617,
+     "risk": 1184,
+     "risk_pct": 3.61
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 32686,
+     "normal": 31748,
+     "risk": 938,
+     "risk_pct": 2.87
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 33255,
+     "normal": 32010,
+     "risk": 1245,
+     "risk_pct": 3.74
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 29701,
+     "normal": 28634,
+     "risk": 1067,
+     "risk_pct": 3.59
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 32607,
+     "normal": 32406,
+     "risk": 201,
+     "risk_pct": 0.62
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 32948,
+     "normal": 31148,
+     "risk": 1800,
+     "risk_pct": 5.46
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 34028,
+     "normal": 31380,
+     "risk": 2648,
+     "risk_pct": 7.78
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 32835,
+     "normal": 32154,
+     "risk": 679,
+     "risk_pct": 2.07
+    }
+   }
+  },
+  {
+   "zone_code": "06",
+   "zone": "เขตสุขภาพที่ 6",
+   "province_code": "11",
+   "province": "สมุทรปราการ",
+   "target": 216888,
+   "screened_all_9": 51161,
+   "total_risk_cases": 14118,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 5.35,
+   "top_risk_count": 2810,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 52527,
+     "normal": 50519,
+     "risk": 2810,
+     "risk_pct": 5.35
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 52872,
+     "normal": 50562,
+     "risk": 1585,
+     "risk_pct": 3
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 51814,
+     "normal": 50751,
+     "risk": 1063,
+     "risk_pct": 2.05
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 53349,
+     "normal": 51273,
+     "risk": 2076,
+     "risk_pct": 3.89
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 52733,
+     "normal": 51715,
+     "risk": 1018,
+     "risk_pct": 1.93
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 54932,
+     "normal": 54509,
+     "risk": 423,
+     "risk_pct": 0.77
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 53081,
+     "normal": 50890,
+     "risk": 2191,
+     "risk_pct": 4.13
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 52387,
+     "normal": 50360,
+     "risk": 2027,
+     "risk_pct": 3.87
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 52520,
+     "normal": 51594,
+     "risk": 925,
+     "risk_pct": 1.76
+    }
+   }
+  },
+  {
+   "zone_code": "06",
+   "zone": "เขตสุขภาพที่ 6",
+   "province_code": "20",
+   "province": "ชลบุรี",
+   "target": 246996,
+   "screened_all_9": 27070,
+   "total_risk_cases": 21824,
+   "top_risk_key": "oral",
+   "top_risk_name": "สุขภาพช่องปาก",
+   "top_risk_pct": 16.6,
+   "top_risk_count": 5035,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 28704,
+     "normal": 24914,
+     "risk": 4307,
+     "risk_pct": 15
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 28124,
+     "normal": 26252,
+     "risk": 1824,
+     "risk_pct": 6.49
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 28481,
+     "normal": 26462,
+     "risk": 2019,
+     "risk_pct": 7.09
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 28861,
+     "normal": 26885,
+     "risk": 1976,
+     "risk_pct": 6.85
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 28317,
+     "normal": 26698,
+     "risk": 1619,
+     "risk_pct": 5.72
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 35256,
+     "normal": 34614,
+     "risk": 642,
+     "risk_pct": 1.82
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 28604,
+     "normal": 25742,
+     "risk": 2862,
+     "risk_pct": 10.01
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 30324,
+     "normal": 25289,
+     "risk": 5035,
+     "risk_pct": 16.6
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 28610,
+     "normal": 26996,
+     "risk": 1540,
+     "risk_pct": 5.38
+    }
+   }
+  },
+  {
+   "zone_code": "06",
+   "zone": "เขตสุขภาพที่ 6",
+   "province_code": "21",
+   "province": "ระยอง",
+   "target": 118205,
+   "screened_all_9": 24910,
+   "total_risk_cases": 12655,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 11.67,
+   "top_risk_count": 2973,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 25467,
+     "normal": 23804,
+     "risk": 2973,
+     "risk_pct": 11.67
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 25311,
+     "normal": 23881,
+     "risk": 1420,
+     "risk_pct": 5.61
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 24758,
+     "normal": 23736,
+     "risk": 1022,
+     "risk_pct": 4.13
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 25505,
+     "normal": 23998,
+     "risk": 1507,
+     "risk_pct": 5.91
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 21640,
+     "normal": 20662,
+     "risk": 978,
+     "risk_pct": 4.52
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 30713,
+     "normal": 30390,
+     "risk": 323,
+     "risk_pct": 1.05
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 25274,
+     "normal": 23628,
+     "risk": 1646,
+     "risk_pct": 6.51
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 25783,
+     "normal": 23672,
+     "risk": 2111,
+     "risk_pct": 8.19
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 25377,
+     "normal": 24695,
+     "risk": 675,
+     "risk_pct": 2.66
+    }
+   }
+  },
+  {
+   "zone_code": "06",
+   "zone": "เขตสุขภาพที่ 6",
+   "province_code": "22",
+   "province": "จันทบุรี",
+   "target": 114584,
+   "screened_all_9": 22278,
+   "total_risk_cases": 17551,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 14.83,
+   "top_risk_count": 3703,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 24963,
+     "normal": 21673,
+     "risk": 3703,
+     "risk_pct": 14.83
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 24302,
+     "normal": 21600,
+     "risk": 1448,
+     "risk_pct": 5.96
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 23796,
+     "normal": 22258,
+     "risk": 1538,
+     "risk_pct": 6.46
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 26282,
+     "normal": 24469,
+     "risk": 1813,
+     "risk_pct": 6.9
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 24956,
+     "normal": 23483,
+     "risk": 1473,
+     "risk_pct": 5.9
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 27480,
+     "normal": 27023,
+     "risk": 457,
+     "risk_pct": 1.66
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 23470,
+     "normal": 20888,
+     "risk": 2582,
+     "risk_pct": 11
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 26679,
+     "normal": 23355,
+     "risk": 3324,
+     "risk_pct": 12.46
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 24092,
+     "normal": 22879,
+     "risk": 1213,
+     "risk_pct": 5.03
+    }
+   }
+  },
+  {
+   "zone_code": "06",
+   "zone": "เขตสุขภาพที่ 6",
+   "province_code": "23",
+   "province": "ตราด",
+   "target": 43976,
+   "screened_all_9": 16061,
+   "total_risk_cases": 10182,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 13.74,
+   "top_risk_count": 2211,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 16092,
+     "normal": 13918,
+     "risk": 2211,
+     "risk_pct": 13.74
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 16085,
+     "normal": 15341,
+     "risk": 743,
+     "risk_pct": 4.62
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 16089,
+     "normal": 15212,
+     "risk": 877,
+     "risk_pct": 5.45
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 16306,
+     "normal": 15302,
+     "risk": 1004,
+     "risk_pct": 6.16
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 16083,
+     "normal": 15222,
+     "risk": 861,
+     "risk_pct": 5.35
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 18353,
+     "normal": 18102,
+     "risk": 251,
+     "risk_pct": 1.37
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 16094,
+     "normal": 14442,
+     "risk": 1652,
+     "risk_pct": 10.26
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 16082,
+     "normal": 14268,
+     "risk": 1814,
+     "risk_pct": 11.28
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 16085,
+     "normal": 15316,
+     "risk": 769,
+     "risk_pct": 4.78
+    }
+   }
+  },
+  {
+   "zone_code": "06",
+   "zone": "เขตสุขภาพที่ 6",
+   "province_code": "24",
+   "province": "ฉะเชิงเทรา",
+   "target": 144317,
+   "screened_all_9": 29947,
+   "total_risk_cases": 13448,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 10.23,
+   "top_risk_count": 3203,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 31312,
+     "normal": 28559,
+     "risk": 3203,
+     "risk_pct": 10.23
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 30841,
+     "normal": 28514,
+     "risk": 1325,
+     "risk_pct": 4.3
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 31132,
+     "normal": 30259,
+     "risk": 873,
+     "risk_pct": 2.8
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 31969,
+     "normal": 30452,
+     "risk": 1517,
+     "risk_pct": 4.75
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 31088,
+     "normal": 29987,
+     "risk": 1101,
+     "risk_pct": 3.54
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 34826,
+     "normal": 34494,
+     "risk": 332,
+     "risk_pct": 0.95
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 31415,
+     "normal": 29278,
+     "risk": 2137,
+     "risk_pct": 6.8
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 31840,
+     "normal": 29594,
+     "risk": 2246,
+     "risk_pct": 7.05
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 30412,
+     "normal": 29698,
+     "risk": 714,
+     "risk_pct": 2.35
+    }
+   }
+  },
+  {
+   "zone_code": "06",
+   "zone": "เขตสุขภาพที่ 6",
+   "province_code": "25",
+   "province": "ปราจีนบุรี",
+   "target": 96660,
+   "screened_all_9": 24717,
+   "total_risk_cases": 25395,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 19.82,
+   "top_risk_count": 5260,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 26542,
+     "normal": 22023,
+     "risk": 5260,
+     "risk_pct": 19.82
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 25155,
+     "normal": 23029,
+     "risk": 2086,
+     "risk_pct": 8.29
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 24957,
+     "normal": 22722,
+     "risk": 2235,
+     "risk_pct": 8.96
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 26845,
+     "normal": 24337,
+     "risk": 2508,
+     "risk_pct": 9.34
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 24755,
+     "normal": 22737,
+     "risk": 2018,
+     "risk_pct": 8.15
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 27850,
+     "normal": 27031,
+     "risk": 819,
+     "risk_pct": 2.94
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 26529,
+     "normal": 23212,
+     "risk": 3317,
+     "risk_pct": 12.5
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 26528,
+     "normal": 21771,
+     "risk": 4757,
+     "risk_pct": 17.93
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 25102,
+     "normal": 22707,
+     "risk": 2395,
+     "risk_pct": 9.54
+    }
+   }
+  },
+  {
+   "zone_code": "06",
+   "zone": "เขตสุขภาพที่ 6",
+   "province_code": "27",
+   "province": "สระแก้ว",
+   "target": 94319,
+   "screened_all_9": 46404,
+   "total_risk_cases": 31740,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 14.1,
+   "top_risk_count": 6779,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 48073,
+     "normal": 43681,
+     "risk": 6779,
+     "risk_pct": 14.1
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 47728,
+     "normal": 44861,
+     "risk": 2427,
+     "risk_pct": 5.09
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 47593,
+     "normal": 44977,
+     "risk": 2616,
+     "risk_pct": 5.5
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 48314,
+     "normal": 44884,
+     "risk": 3430,
+     "risk_pct": 7.1
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 43464,
+     "normal": 41054,
+     "risk": 2410,
+     "risk_pct": 5.54
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 49441,
+     "normal": 48588,
+     "risk": 853,
+     "risk_pct": 1.73
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 47809,
+     "normal": 43797,
+     "risk": 4012,
+     "risk_pct": 8.39
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 47750,
+     "normal": 41096,
+     "risk": 6654,
+     "risk_pct": 13.94
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 47132,
+     "normal": 44562,
+     "risk": 2559,
+     "risk_pct": 5.43
+    }
+   }
+  },
+  {
+   "zone_code": "07",
+   "zone": "เขตสุขภาพที่ 7",
+   "province_code": "40",
+   "province": "ขอนแก่น",
+   "target": 350434,
+   "screened_all_9": 153026,
+   "total_risk_cases": 130255,
+   "top_risk_key": "oral",
+   "top_risk_name": "สุขภาพช่องปาก",
+   "top_risk_pct": 15.85,
+   "top_risk_count": 25436,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 160241,
+     "normal": 138864,
+     "risk": 23487,
+     "risk_pct": 14.66
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 156229,
+     "normal": 143749,
+     "risk": 11815,
+     "risk_pct": 7.56
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 154040,
+     "normal": 142174,
+     "risk": 11866,
+     "risk_pct": 7.7
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 164873,
+     "normal": 151909,
+     "risk": 12964,
+     "risk_pct": 7.86
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 157481,
+     "normal": 146042,
+     "risk": 11439,
+     "risk_pct": 7.26
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 169672,
+     "normal": 166075,
+     "risk": 3597,
+     "risk_pct": 2.12
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 161823,
+     "normal": 143286,
+     "risk": 18537,
+     "risk_pct": 11.46
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 160437,
+     "normal": 135001,
+     "risk": 25436,
+     "risk_pct": 15.85
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 154202,
+     "normal": 143086,
+     "risk": 11114,
+     "risk_pct": 7.21
+    }
+   }
+  },
+  {
+   "zone_code": "07",
+   "zone": "เขตสุขภาพที่ 7",
+   "province_code": "44",
+   "province": "มหาสารคาม",
+   "target": 189509,
+   "screened_all_9": 55632,
+   "total_risk_cases": 38345,
+   "top_risk_key": "oral",
+   "top_risk_name": "สุขภาพช่องปาก",
+   "top_risk_pct": 12.15,
+   "top_risk_count": 7542,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 62108,
+     "normal": 56292,
+     "risk": 6788,
+     "risk_pct": 10.93
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 62075,
+     "normal": 58483,
+     "risk": 3576,
+     "risk_pct": 5.76
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 56970,
+     "normal": 52534,
+     "risk": 4436,
+     "risk_pct": 7.79
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 63508,
+     "normal": 58963,
+     "risk": 4545,
+     "risk_pct": 7.16
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 62071,
+     "normal": 59433,
+     "risk": 2638,
+     "risk_pct": 4.25
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 72767,
+     "normal": 72013,
+     "risk": 754,
+     "risk_pct": 1.04
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 62069,
+     "normal": 56729,
+     "risk": 5340,
+     "risk_pct": 8.6
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 62086,
+     "normal": 54544,
+     "risk": 7542,
+     "risk_pct": 12.15
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 57156,
+     "normal": 54430,
+     "risk": 2726,
+     "risk_pct": 4.77
+    }
+   }
+  },
+  {
+   "zone_code": "07",
+   "zone": "เขตสุขภาพที่ 7",
+   "province_code": "45",
+   "province": "ร้อยเอ็ด",
+   "target": 252554,
+   "screened_all_9": 116963,
+   "total_risk_cases": 91981,
+   "top_risk_key": "oral",
+   "top_risk_name": "สุขภาพช่องปาก",
+   "top_risk_pct": 15.93,
+   "top_risk_count": 19062,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 119672,
+     "normal": 104108,
+     "risk": 16578,
+     "risk_pct": 13.85
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 117804,
+     "normal": 109376,
+     "risk": 8404,
+     "risk_pct": 7.13
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 117249,
+     "normal": 108779,
+     "risk": 8470,
+     "risk_pct": 7.22
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 120148,
+     "normal": 111166,
+     "risk": 8982,
+     "risk_pct": 7.48
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 119762,
+     "normal": 112524,
+     "risk": 7238,
+     "risk_pct": 6.04
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 129527,
+     "normal": 127316,
+     "risk": 2211,
+     "risk_pct": 1.71
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 119638,
+     "normal": 106259,
+     "risk": 13379,
+     "risk_pct": 11.18
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 119668,
+     "normal": 100606,
+     "risk": 19062,
+     "risk_pct": 15.93
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 117397,
+     "normal": 109739,
+     "risk": 7657,
+     "risk_pct": 6.52
+    }
+   }
+  },
+  {
+   "zone_code": "07",
+   "zone": "เขตสุขภาพที่ 7",
+   "province_code": "46",
+   "province": "กาฬสินธุ์",
+   "target": 190133,
+   "screened_all_9": 98856,
+   "total_risk_cases": 10968,
+   "top_risk_key": "adl",
+   "top_risk_name": "กิจวัตรประจำวัน (ADL)",
+   "top_risk_pct": 3.28,
+   "top_risk_count": 3550,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 106768,
+     "normal": 105765,
+     "risk": 2977,
+     "risk_pct": 2.79
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 103576,
+     "normal": 102730,
+     "risk": 433,
+     "risk_pct": 0.42
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 100859,
+     "normal": 99830,
+     "risk": 1029,
+     "risk_pct": 1.02
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 108119,
+     "normal": 104569,
+     "risk": 3550,
+     "risk_pct": 3.28
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 101649,
+     "normal": 100844,
+     "risk": 805,
+     "risk_pct": 0.79
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 108654,
+     "normal": 108533,
+     "risk": 121,
+     "risk_pct": 0.11
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 107217,
+     "normal": 106704,
+     "risk": 513,
+     "risk_pct": 0.48
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 107852,
+     "normal": 106424,
+     "risk": 1428,
+     "risk_pct": 1.32
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 99701,
+     "normal": 99589,
+     "risk": 112,
+     "risk_pct": 0.11
+    }
+   }
+  },
+  {
+   "zone_code": "08",
+   "zone": "เขตสุขภาพที่ 8",
+   "province_code": "38",
+   "province": "บึงกาฬ",
+   "target": 69866,
+   "screened_all_9": 36734,
+   "total_risk_cases": 31134,
+   "top_risk_key": "oral",
+   "top_risk_name": "สุขภาพช่องปาก",
+   "top_risk_pct": 16.37,
+   "top_risk_count": 6130,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 37431,
+     "normal": 32077,
+     "risk": 5755,
+     "risk_pct": 15.37
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 37413,
+     "normal": 34137,
+     "risk": 2735,
+     "risk_pct": 7.31
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 37341,
+     "normal": 34559,
+     "risk": 2782,
+     "risk_pct": 7.45
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 38002,
+     "normal": 35170,
+     "risk": 2832,
+     "risk_pct": 7.45
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 36758,
+     "normal": 33928,
+     "risk": 2830,
+     "risk_pct": 7.7
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 38073,
+     "normal": 36864,
+     "risk": 1209,
+     "risk_pct": 3.18
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 37388,
+     "normal": 33133,
+     "risk": 4255,
+     "risk_pct": 11.38
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 37445,
+     "normal": 31315,
+     "risk": 6130,
+     "risk_pct": 16.37
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 36747,
+     "normal": 34141,
+     "risk": 2606,
+     "risk_pct": 7.09
+    }
+   }
+  },
+  {
+   "zone_code": "08",
+   "zone": "เขตสุขภาพที่ 8",
+   "province_code": "39",
+   "province": "หนองบัวลำภู",
+   "target": 100424,
+   "screened_all_9": 55378,
+   "total_risk_cases": 39469,
+   "top_risk_key": "oral",
+   "top_risk_name": "สุขภาพช่องปาก",
+   "top_risk_pct": 14.33,
+   "top_risk_count": 8129,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 56663,
+     "normal": 50209,
+     "risk": 7578,
+     "risk_pct": 13.37
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 56426,
+     "normal": 52895,
+     "risk": 3478,
+     "risk_pct": 6.16
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 56177,
+     "normal": 52362,
+     "risk": 3815,
+     "risk_pct": 6.79
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 56292,
+     "normal": 52435,
+     "risk": 3857,
+     "risk_pct": 6.85
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 56606,
+     "normal": 53627,
+     "risk": 2979,
+     "risk_pct": 5.26
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 56796,
+     "normal": 55876,
+     "risk": 920,
+     "risk_pct": 1.62
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 56808,
+     "normal": 51494,
+     "risk": 5314,
+     "risk_pct": 9.35
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 56742,
+     "normal": 48613,
+     "risk": 8129,
+     "risk_pct": 14.33
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 56241,
+     "normal": 52842,
+     "risk": 3399,
+     "risk_pct": 6.04
+    }
+   }
+  },
+  {
+   "zone_code": "08",
+   "zone": "เขตสุขภาพที่ 8",
+   "province_code": "41",
+   "province": "อุดรธานี",
+   "target": 290978,
+   "screened_all_9": 116741,
+   "total_risk_cases": 65143,
+   "top_risk_key": "oral",
+   "top_risk_name": "สุขภาพช่องปาก",
+   "top_risk_pct": 10.71,
+   "top_risk_count": 12730,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 118898,
+     "normal": 110352,
+     "risk": 12036,
+     "risk_pct": 10.12
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 118019,
+     "normal": 111913,
+     "risk": 5932,
+     "risk_pct": 5.03
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 117580,
+     "normal": 111345,
+     "risk": 6235,
+     "risk_pct": 5.3
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 118724,
+     "normal": 111283,
+     "risk": 7441,
+     "risk_pct": 6.27
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 117031,
+     "normal": 112581,
+     "risk": 4450,
+     "risk_pct": 3.8
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 117861,
+     "normal": 116217,
+     "risk": 1644,
+     "risk_pct": 1.39
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 118657,
+     "normal": 109315,
+     "risk": 9342,
+     "risk_pct": 7.87
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 118870,
+     "normal": 106140,
+     "risk": 12730,
+     "risk_pct": 10.71
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 117590,
+     "normal": 112257,
+     "risk": 5333,
+     "risk_pct": 4.54
+    }
+   }
+  },
+  {
+   "zone_code": "08",
+   "zone": "เขตสุขภาพที่ 8",
+   "province_code": "42",
+   "province": "เลย",
+   "target": 137872,
+   "screened_all_9": 66000,
+   "total_risk_cases": 50273,
+   "top_risk_key": "oral",
+   "top_risk_name": "สุขภาพช่องปาก",
+   "top_risk_pct": 14.98,
+   "top_risk_count": 10526,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 70177,
+     "normal": 62086,
+     "risk": 10065,
+     "risk_pct": 14.34
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 69843,
+     "normal": 65295,
+     "risk": 4200,
+     "risk_pct": 6.01
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 66444,
+     "normal": 61724,
+     "risk": 4720,
+     "risk_pct": 7.1
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 70630,
+     "normal": 65684,
+     "risk": 4946,
+     "risk_pct": 7
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 70142,
+     "normal": 66002,
+     "risk": 4140,
+     "risk_pct": 5.9
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 71442,
+     "normal": 70359,
+     "risk": 1083,
+     "risk_pct": 1.52
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 70159,
+     "normal": 63060,
+     "risk": 7099,
+     "risk_pct": 10.12
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 70262,
+     "normal": 59736,
+     "risk": 10526,
+     "risk_pct": 14.98
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 67190,
+     "normal": 63687,
+     "risk": 3494,
+     "risk_pct": 5.2
+    }
+   }
+  },
+  {
+   "zone_code": "08",
+   "zone": "เขตสุขภาพที่ 8",
+   "province_code": "43",
+   "province": "หนองคาย",
+   "target": 91947,
+   "screened_all_9": 48909,
+   "total_risk_cases": 26673,
+   "top_risk_key": "oral",
+   "top_risk_name": "สุขภาพช่องปาก",
+   "top_risk_pct": 10.5,
+   "top_risk_count": 5248,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 50095,
+     "normal": 45057,
+     "risk": 5227,
+     "risk_pct": 10.43
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 49656,
+     "normal": 46564,
+     "risk": 2233,
+     "risk_pct": 4.5
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 49614,
+     "normal": 47229,
+     "risk": 2385,
+     "risk_pct": 4.81
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 50097,
+     "normal": 47288,
+     "risk": 2809,
+     "risk_pct": 5.61
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 49852,
+     "normal": 47737,
+     "risk": 2115,
+     "risk_pct": 4.24
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 49754,
+     "normal": 49096,
+     "risk": 658,
+     "risk_pct": 1.32
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 50006,
+     "normal": 46160,
+     "risk": 3846,
+     "risk_pct": 7.69
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 50002,
+     "normal": 44754,
+     "risk": 5248,
+     "risk_pct": 10.5
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 48912,
+     "normal": 46760,
+     "risk": 2152,
+     "risk_pct": 4.4
+    }
+   }
+  },
+  {
+   "zone_code": "08",
+   "zone": "เขตสุขภาพที่ 8",
+   "province_code": "47",
+   "province": "สกลนคร",
+   "target": 207937,
+   "screened_all_9": 103328,
+   "total_risk_cases": 104899,
+   "top_risk_key": "oral",
+   "top_risk_name": "สุขภาพช่องปาก",
+   "top_risk_pct": 20.4,
+   "top_risk_count": 21766,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 106370,
+     "normal": 87260,
+     "risk": 20415,
+     "risk_pct": 19.19
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 104958,
+     "normal": 95465,
+     "risk": 9438,
+     "risk_pct": 8.99
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 104311,
+     "normal": 94593,
+     "risk": 9718,
+     "risk_pct": 9.32
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 107048,
+     "normal": 98022,
+     "risk": 9026,
+     "risk_pct": 8.43
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 104946,
+     "normal": 95994,
+     "risk": 8952,
+     "risk_pct": 8.53
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 105956,
+     "normal": 103457,
+     "risk": 2499,
+     "risk_pct": 2.36
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 106366,
+     "normal": 91746,
+     "risk": 14620,
+     "risk_pct": 13.74
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 106703,
+     "normal": 84937,
+     "risk": 21766,
+     "risk_pct": 20.4
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 103836,
+     "normal": 95371,
+     "risk": 8465,
+     "risk_pct": 8.15
+    }
+   }
+  },
+  {
+   "zone_code": "08",
+   "zone": "เขตสุขภาพที่ 8",
+   "province_code": "48",
+   "province": "นครพนม",
+   "target": 119226,
+   "screened_all_9": 63084,
+   "total_risk_cases": 44019,
+   "top_risk_key": "oral",
+   "top_risk_name": "สุขภาพช่องปาก",
+   "top_risk_pct": 14.36,
+   "top_risk_count": 9335,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 65007,
+     "normal": 58182,
+     "risk": 8460,
+     "risk_pct": 13.01
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 63799,
+     "normal": 59969,
+     "risk": 3674,
+     "risk_pct": 5.76
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 64041,
+     "normal": 59969,
+     "risk": 4072,
+     "risk_pct": 6.36
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 65032,
+     "normal": 60247,
+     "risk": 4785,
+     "risk_pct": 7.36
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 61578,
+     "normal": 58061,
+     "risk": 3517,
+     "risk_pct": 5.71
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 66588,
+     "normal": 65672,
+     "risk": 916,
+     "risk_pct": 1.38
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 64900,
+     "normal": 58881,
+     "risk": 6019,
+     "risk_pct": 9.27
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 64990,
+     "normal": 55655,
+     "risk": 9335,
+     "risk_pct": 14.36
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 63686,
+     "normal": 60434,
+     "risk": 3241,
+     "risk_pct": 5.09
+    }
+   }
+  },
+  {
+   "zone_code": "09",
+   "zone": "เขตสุขภาพที่ 9",
+   "province_code": "30",
+   "province": "นครราชสีมา",
+   "target": 511109,
+   "screened_all_9": 229882,
+   "total_risk_cases": 199282,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 18.29,
+   "top_risk_count": 43265,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 236554,
+     "normal": 200707,
+     "risk": 43265,
+     "risk_pct": 18.29
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 236276,
+     "normal": 218031,
+     "risk": 15583,
+     "risk_pct": 6.6
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 233573,
+     "normal": 216163,
+     "risk": 17410,
+     "risk_pct": 7.45
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 238413,
+     "normal": 220878,
+     "risk": 17535,
+     "risk_pct": 7.35
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 236291,
+     "normal": 216047,
+     "risk": 20244,
+     "risk_pct": 8.57
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 238704,
+     "normal": 234337,
+     "risk": 4367,
+     "risk_pct": 1.83
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 233785,
+     "normal": 207329,
+     "risk": 26456,
+     "risk_pct": 11.32
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 236659,
+     "normal": 196608,
+     "risk": 40051,
+     "risk_pct": 16.92
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 233497,
+     "normal": 219117,
+     "risk": 14371,
+     "risk_pct": 6.15
+    }
+   }
+  },
+  {
+   "zone_code": "09",
+   "zone": "เขตสุขภาพที่ 9",
+   "province_code": "31",
+   "province": "บุรีรัมย์",
+   "target": 270003,
+   "screened_all_9": 116848,
+   "total_risk_cases": 104780,
+   "top_risk_key": "oral",
+   "top_risk_name": "สุขภาพช่องปาก",
+   "top_risk_pct": 17.62,
+   "top_risk_count": 20755,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 117757,
+     "normal": 99169,
+     "risk": 20281,
+     "risk_pct": 17.22
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 117675,
+     "normal": 108802,
+     "risk": 8717,
+     "risk_pct": 7.41
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 117582,
+     "normal": 107200,
+     "risk": 10382,
+     "risk_pct": 8.83
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 117799,
+     "normal": 108664,
+     "risk": 9135,
+     "risk_pct": 7.75
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 117707,
+     "normal": 108178,
+     "risk": 9529,
+     "risk_pct": 8.1
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 116841,
+     "normal": 114043,
+     "risk": 2798,
+     "risk_pct": 2.39
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 120170,
+     "normal": 106207,
+     "risk": 13963,
+     "risk_pct": 11.62
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 117821,
+     "normal": 97066,
+     "risk": 20755,
+     "risk_pct": 17.62
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 117583,
+     "normal": 108363,
+     "risk": 9220,
+     "risk_pct": 7.84
+    }
+   }
+  },
+  {
+   "zone_code": "09",
+   "zone": "เขตสุขภาพที่ 9",
+   "province_code": "32",
+   "province": "สุรินทร์",
+   "target": 251983,
+   "screened_all_9": 95282,
+   "total_risk_cases": 112349,
+   "top_risk_key": "oral",
+   "top_risk_name": "สุขภาพช่องปาก",
+   "top_risk_pct": 23.23,
+   "top_risk_count": 22184,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 95522,
+     "normal": 74676,
+     "risk": 21590,
+     "risk_pct": 22.6
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 95482,
+     "normal": 85459,
+     "risk": 9969,
+     "risk_pct": 10.44
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 95454,
+     "normal": 85127,
+     "risk": 10327,
+     "risk_pct": 10.82
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 96613,
+     "normal": 87356,
+     "risk": 9257,
+     "risk_pct": 9.58
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 95489,
+     "normal": 83755,
+     "risk": 11734,
+     "risk_pct": 12.29
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 95615,
+     "normal": 92609,
+     "risk": 3006,
+     "risk_pct": 3.14
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 95543,
+     "normal": 80518,
+     "risk": 15025,
+     "risk_pct": 15.73
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 95479,
+     "normal": 73295,
+     "risk": 22184,
+     "risk_pct": 23.23
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 95489,
+     "normal": 86232,
+     "risk": 9257,
+     "risk_pct": 9.69
+    }
+   }
+  },
+  {
+   "zone_code": "09",
+   "zone": "เขตสุขภาพที่ 9",
+   "province_code": "36",
+   "province": "ชัยภูมิ",
+   "target": 229150,
+   "screened_all_9": 73509,
+   "total_risk_cases": 71780,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 18.58,
+   "top_risk_count": 13862,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 74618,
+     "normal": 61576,
+     "risk": 13862,
+     "risk_pct": 18.58
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 73890,
+     "normal": 67655,
+     "risk": 6045,
+     "risk_pct": 8.18
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 73632,
+     "normal": 66648,
+     "risk": 6984,
+     "risk_pct": 9.49
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 74674,
+     "normal": 68356,
+     "risk": 6318,
+     "risk_pct": 8.46
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 74378,
+     "normal": 67078,
+     "risk": 7300,
+     "risk_pct": 9.81
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 74939,
+     "normal": 73277,
+     "risk": 1662,
+     "risk_pct": 2.22
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 74624,
+     "normal": 64172,
+     "risk": 10452,
+     "risk_pct": 14.01
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 74527,
+     "normal": 61228,
+     "risk": 13299,
+     "risk_pct": 17.84
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 73630,
+     "normal": 67772,
+     "risk": 5858,
+     "risk_pct": 7.96
+    }
+   }
+  },
+  {
+   "zone_code": "10",
+   "zone": "เขตสุขภาพที่ 10",
+   "province_code": "33",
+   "province": "ศรีสะเกษ",
+   "target": 264073,
+   "screened_all_9": 106977,
+   "total_risk_cases": 114675,
+   "top_risk_key": "oral",
+   "top_risk_name": "สุขภาพช่องปาก",
+   "top_risk_pct": 18.94,
+   "top_risk_count": 22970,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 121276,
+     "normal": 106429,
+     "risk": 22660,
+     "risk_pct": 18.68
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 110140,
+     "normal": 98549,
+     "risk": 10047,
+     "risk_pct": 9.12
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 108790,
+     "normal": 98641,
+     "risk": 10149,
+     "risk_pct": 9.33
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 122962,
+     "normal": 111438,
+     "risk": 11524,
+     "risk_pct": 9.37
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 109671,
+     "normal": 99600,
+     "risk": 10071,
+     "risk_pct": 9.18
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 124681,
+     "normal": 121962,
+     "risk": 2719,
+     "risk_pct": 2.18
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 121738,
+     "normal": 106316,
+     "risk": 15422,
+     "risk_pct": 12.67
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 121309,
+     "normal": 98339,
+     "risk": 22970,
+     "risk_pct": 18.94
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 108606,
+     "normal": 99370,
+     "risk": 9113,
+     "risk_pct": 8.39
+    }
+   }
+  },
+  {
+   "zone_code": "10",
+   "zone": "เขตสุขภาพที่ 10",
+   "province_code": "34",
+   "province": "อุบลราชธานี",
+   "target": 316181,
+   "screened_all_9": 153703,
+   "total_risk_cases": 122211,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 15.21,
+   "top_risk_count": 23781,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 156344,
+     "normal": 140310,
+     "risk": 23781,
+     "risk_pct": 15.21
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 154717,
+     "normal": 143643,
+     "risk": 10986,
+     "risk_pct": 7.1
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 154636,
+     "normal": 142480,
+     "risk": 12156,
+     "risk_pct": 7.86
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 157970,
+     "normal": 144444,
+     "risk": 13526,
+     "risk_pct": 8.56
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 146226,
+     "normal": 136685,
+     "risk": 9541,
+     "risk_pct": 6.52
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 157318,
+     "normal": 154729,
+     "risk": 2589,
+     "risk_pct": 1.65
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 156392,
+     "normal": 139799,
+     "risk": 16593,
+     "risk_pct": 10.61
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 157855,
+     "normal": 133978,
+     "risk": 23877,
+     "risk_pct": 15.13
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 154638,
+     "normal": 145471,
+     "risk": 9162,
+     "risk_pct": 5.92
+    }
+   }
+  },
+  {
+   "zone_code": "10",
+   "zone": "เขตสุขภาพที่ 10",
+   "province_code": "35",
+   "province": "ยโสธร",
+   "target": 96091,
+   "screened_all_9": 47764,
+   "total_risk_cases": 44470,
+   "top_risk_key": "oral",
+   "top_risk_name": "สุขภาพช่องปาก",
+   "top_risk_pct": 19.01,
+   "top_risk_count": 9405,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 48988,
+     "normal": 42036,
+     "risk": 7926,
+     "risk_pct": 16.18
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 48425,
+     "normal": 44522,
+     "risk": 3897,
+     "risk_pct": 8.05
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 48681,
+     "normal": 44737,
+     "risk": 3944,
+     "risk_pct": 8.1
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 50576,
+     "normal": 46242,
+     "risk": 4334,
+     "risk_pct": 8.57
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 49272,
+     "normal": 45200,
+     "risk": 4072,
+     "risk_pct": 8.26
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 50364,
+     "normal": 49624,
+     "risk": 740,
+     "risk_pct": 1.47
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 49514,
+     "normal": 42461,
+     "risk": 7053,
+     "risk_pct": 14.24
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 49474,
+     "normal": 40069,
+     "risk": 9405,
+     "risk_pct": 19.01
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 48331,
+     "normal": 45232,
+     "risk": 3099,
+     "risk_pct": 6.41
+    }
+   }
+  },
+  {
+   "zone_code": "10",
+   "zone": "เขตสุขภาพที่ 10",
+   "province_code": "37",
+   "province": "อำนาจเจริญ",
+   "target": 71307,
+   "screened_all_9": 35449,
+   "total_risk_cases": 35388,
+   "top_risk_key": "oral",
+   "top_risk_name": "สุขภาพช่องปาก",
+   "top_risk_pct": 18.64,
+   "top_risk_count": 7213,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 37527,
+     "normal": 32183,
+     "risk": 6245,
+     "risk_pct": 16.64
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 36578,
+     "normal": 32776,
+     "risk": 3421,
+     "risk_pct": 9.35
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 35870,
+     "normal": 32266,
+     "risk": 3604,
+     "risk_pct": 10.05
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 39244,
+     "normal": 36005,
+     "risk": 3239,
+     "risk_pct": 8.25
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 39759,
+     "normal": 37207,
+     "risk": 2552,
+     "risk_pct": 6.42
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 38703,
+     "normal": 38035,
+     "risk": 668,
+     "risk_pct": 1.73
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 39765,
+     "normal": 34504,
+     "risk": 5261,
+     "risk_pct": 13.23
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 38697,
+     "normal": 31484,
+     "risk": 7213,
+     "risk_pct": 18.64
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 35788,
+     "normal": 32603,
+     "risk": 3185,
+     "risk_pct": 8.9
+    }
+   }
+  },
+  {
+   "zone_code": "10",
+   "zone": "เขตสุขภาพที่ 10",
+   "province_code": "49",
+   "province": "มุกดาหาร",
+   "target": 61012,
+   "screened_all_9": 40155,
+   "total_risk_cases": 37303,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 17.93,
+   "top_risk_count": 7505,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 41863,
+     "normal": 36303,
+     "risk": 7505,
+     "risk_pct": 17.93
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 40390,
+     "normal": 37209,
+     "risk": 3093,
+     "risk_pct": 7.66
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 40294,
+     "normal": 36378,
+     "risk": 3916,
+     "risk_pct": 9.72
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 42237,
+     "normal": 38555,
+     "risk": 3682,
+     "risk_pct": 8.72
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 40001,
+     "normal": 36644,
+     "risk": 3357,
+     "risk_pct": 8.39
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 41953,
+     "normal": 41217,
+     "risk": 736,
+     "risk_pct": 1.75
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 41855,
+     "normal": 36805,
+     "risk": 5050,
+     "risk_pct": 12.07
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 41855,
+     "normal": 34402,
+     "risk": 7453,
+     "risk_pct": 17.81
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 40336,
+     "normal": 37825,
+     "risk": 2511,
+     "risk_pct": 6.23
+    }
+   }
+  },
+  {
+   "zone_code": "11",
+   "zone": "เขตสุขภาพที่ 11",
+   "province_code": "80",
+   "province": "นครศรีธรรมราช",
+   "target": 301055,
+   "screened_all_9": 132152,
+   "total_risk_cases": 87878,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 13.65,
+   "top_risk_count": 19113,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 140021,
+     "normal": 125497,
+     "risk": 19113,
+     "risk_pct": 13.65
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 135608,
+     "normal": 128202,
+     "risk": 7395,
+     "risk_pct": 5.45
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 133237,
+     "normal": 125793,
+     "risk": 7444,
+     "risk_pct": 5.59
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 142600,
+     "normal": 133383,
+     "risk": 9217,
+     "risk_pct": 6.46
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 130209,
+     "normal": 122795,
+     "risk": 7414,
+     "risk_pct": 5.69
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 146169,
+     "normal": 144034,
+     "risk": 2135,
+     "risk_pct": 1.46
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 139967,
+     "normal": 127350,
+     "risk": 12617,
+     "risk_pct": 9.01
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 140233,
+     "normal": 124316,
+     "risk": 15917,
+     "risk_pct": 11.35
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 133089,
+     "normal": 126455,
+     "risk": 6626,
+     "risk_pct": 4.98
+    }
+   }
+  },
+  {
+   "zone_code": "11",
+   "zone": "เขตสุขภาพที่ 11",
+   "province_code": "81",
+   "province": "กระบี่",
+   "target": 71769,
+   "screened_all_9": 31831,
+   "total_risk_cases": 20644,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 13.87,
+   "top_risk_count": 5023,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 36203,
+     "normal": 33505,
+     "risk": 5023,
+     "risk_pct": 13.87
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 32706,
+     "normal": 31056,
+     "risk": 1486,
+     "risk_pct": 4.54
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 33070,
+     "normal": 31112,
+     "risk": 1958,
+     "risk_pct": 5.92
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 36783,
+     "normal": 34359,
+     "risk": 2424,
+     "risk_pct": 6.59
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 31338,
+     "normal": 29782,
+     "risk": 1556,
+     "risk_pct": 4.97
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 36717,
+     "normal": 36163,
+     "risk": 554,
+     "risk_pct": 1.51
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 36068,
+     "normal": 33677,
+     "risk": 2391,
+     "risk_pct": 6.63
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 35888,
+     "normal": 32330,
+     "risk": 3558,
+     "risk_pct": 9.91
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 32447,
+     "normal": 30753,
+     "risk": 1694,
+     "risk_pct": 5.22
+    }
+   }
+  },
+  {
+   "zone_code": "11",
+   "zone": "เขตสุขภาพที่ 11",
+   "province_code": "82",
+   "province": "พังงา",
+   "target": 52085,
+   "screened_all_9": 20624,
+   "total_risk_cases": 12959,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 14.15,
+   "top_risk_count": 3008,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 21255,
+     "normal": 18990,
+     "risk": 3008,
+     "risk_pct": 14.15
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 20761,
+     "normal": 19777,
+     "risk": 983,
+     "risk_pct": 4.73
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 20774,
+     "normal": 19588,
+     "risk": 1186,
+     "risk_pct": 5.71
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 21300,
+     "normal": 20059,
+     "risk": 1241,
+     "risk_pct": 5.83
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 19704,
+     "normal": 18774,
+     "risk": 930,
+     "risk_pct": 4.72
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 21476,
+     "normal": 20998,
+     "risk": 478,
+     "risk_pct": 2.23
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 21277,
+     "normal": 19555,
+     "risk": 1722,
+     "risk_pct": 8.09
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 21199,
+     "normal": 18858,
+     "risk": 2341,
+     "risk_pct": 11.04
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 20743,
+     "normal": 19672,
+     "risk": 1070,
+     "risk_pct": 5.16
+    }
+   }
+  },
+  {
+   "zone_code": "11",
+   "zone": "เขตสุขภาพที่ 11",
+   "province_code": "83",
+   "province": "ภูเก็ต",
+   "target": 44676,
+   "screened_all_9": 4263,
+   "total_risk_cases": 4818,
+   "top_risk_key": "movement",
+   "top_risk_name": "การเคลื่อนไหว/หกล้ม",
+   "top_risk_pct": 19.55,
+   "top_risk_count": 889,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 4624,
+     "normal": 3759,
+     "risk": 880,
+     "risk_pct": 19.03
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 4366,
+     "normal": 3832,
+     "risk": 534,
+     "risk_pct": 12.23
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 4358,
+     "normal": 3859,
+     "risk": 499,
+     "risk_pct": 11.45
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 4814,
+     "normal": 4374,
+     "risk": 440,
+     "risk_pct": 9.14
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 4349,
+     "normal": 4014,
+     "risk": 335,
+     "risk_pct": 7.7
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 4794,
+     "normal": 4625,
+     "risk": 169,
+     "risk_pct": 3.53
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 4547,
+     "normal": 3658,
+     "risk": 889,
+     "risk_pct": 19.55
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 4649,
+     "normal": 3954,
+     "risk": 695,
+     "risk_pct": 14.95
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 4354,
+     "normal": 3977,
+     "risk": 377,
+     "risk_pct": 8.66
+    }
+   }
+  },
+  {
+   "zone_code": "11",
+   "zone": "เขตสุขภาพที่ 11",
+   "province_code": "84",
+   "province": "สุราษฎร์ธานี",
+   "target": 184292,
+   "screened_all_9": 71523,
+   "total_risk_cases": 60176,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 18.75,
+   "top_risk_count": 13585,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 72456,
+     "normal": 62119,
+     "risk": 13585,
+     "risk_pct": 18.75
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 72336,
+     "normal": 67512,
+     "risk": 4751,
+     "risk_pct": 6.57
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 72023,
+     "normal": 66244,
+     "risk": 5779,
+     "risk_pct": 8.02
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 79641,
+     "normal": 73363,
+     "risk": 6278,
+     "risk_pct": 7.88
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 68442,
+     "normal": 63343,
+     "risk": 5099,
+     "risk_pct": 7.45
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 80495,
+     "normal": 79120,
+     "risk": 1375,
+     "risk_pct": 1.71
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 73035,
+     "normal": 65288,
+     "risk": 7747,
+     "risk_pct": 10.61
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 72916,
+     "normal": 61524,
+     "risk": 11392,
+     "risk_pct": 15.62
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 72199,
+     "normal": 68024,
+     "risk": 4170,
+     "risk_pct": 5.78
+    }
+   }
+  },
+  {
+   "zone_code": "11",
+   "zone": "เขตสุขภาพที่ 11",
+   "province_code": "85",
+   "province": "ระนอง",
+   "target": 28820,
+   "screened_all_9": 14065,
+   "total_risk_cases": 7133,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 11.17,
+   "top_risk_count": 1619,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 14489,
+     "normal": 13429,
+     "risk": 1619,
+     "risk_pct": 11.17
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 14289,
+     "normal": 13790,
+     "risk": 496,
+     "risk_pct": 3.47
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 14209,
+     "normal": 13555,
+     "risk": 654,
+     "risk_pct": 4.6
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 14515,
+     "normal": 13745,
+     "risk": 770,
+     "risk_pct": 5.3
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 13440,
+     "normal": 12966,
+     "risk": 474,
+     "risk_pct": 3.53
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 15285,
+     "normal": 15095,
+     "risk": 190,
+     "risk_pct": 1.24
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 14488,
+     "normal": 13460,
+     "risk": 1028,
+     "risk_pct": 7.1
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 14489,
+     "normal": 13166,
+     "risk": 1323,
+     "risk_pct": 9.13
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 14195,
+     "normal": 13616,
+     "risk": 579,
+     "risk_pct": 4.08
+    }
+   }
+  },
+  {
+   "zone_code": "11",
+   "zone": "เขตสุขภาพที่ 11",
+   "province_code": "86",
+   "province": "ชุมพร",
+   "target": 102671,
+   "screened_all_9": 49329,
+   "total_risk_cases": 38080,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 17.15,
+   "top_risk_count": 8731,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 50910,
+     "normal": 44321,
+     "risk": 8731,
+     "risk_pct": 17.15
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 49798,
+     "normal": 46748,
+     "risk": 3050,
+     "risk_pct": 6.12
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 49864,
+     "normal": 46433,
+     "risk": 3431,
+     "risk_pct": 6.88
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 51007,
+     "normal": 47297,
+     "risk": 3710,
+     "risk_pct": 7.27
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 49068,
+     "normal": 46404,
+     "risk": 2664,
+     "risk_pct": 5.43
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 52012,
+     "normal": 51127,
+     "risk": 885,
+     "risk_pct": 1.7
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 50886,
+     "normal": 44847,
+     "risk": 6039,
+     "risk_pct": 11.87
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 50909,
+     "normal": 43939,
+     "risk": 6970,
+     "risk_pct": 13.69
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 49877,
+     "normal": 47272,
+     "risk": 2600,
+     "risk_pct": 5.21
+    }
+   }
+  },
+  {
+   "zone_code": "12",
+   "zone": "เขตสุขภาพที่ 12",
+   "province_code": "90",
+   "province": "สงขลา",
+   "target": 252970,
+   "screened_all_9": 112788,
+   "total_risk_cases": 64756,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 12.34,
+   "top_risk_count": 14293,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 115871,
+     "normal": 108170,
+     "risk": 14293,
+     "risk_pct": 12.34
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 113591,
+     "normal": 105873,
+     "risk": 5017,
+     "risk_pct": 4.42
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 112953,
+     "normal": 107489,
+     "risk": 5464,
+     "risk_pct": 4.84
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 120812,
+     "normal": 114305,
+     "risk": 6507,
+     "risk_pct": 5.39
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 91216,
+     "normal": 85372,
+     "risk": 5844,
+     "risk_pct": 6.41
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 117201,
+     "normal": 115620,
+     "risk": 1581,
+     "risk_pct": 1.35
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 115572,
+     "normal": 105705,
+     "risk": 9867,
+     "risk_pct": 8.54
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 116669,
+     "normal": 104326,
+     "risk": 12343,
+     "risk_pct": 10.58
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 114186,
+     "normal": 110252,
+     "risk": 3840,
+     "risk_pct": 3.36
+    }
+   }
+  },
+  {
+   "zone_code": "12",
+   "zone": "เขตสุขภาพที่ 12",
+   "province_code": "91",
+   "province": "สตูล",
+   "target": 47972,
+   "screened_all_9": 31368,
+   "total_risk_cases": 21038,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 14.35,
+   "top_risk_count": 4560,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 31774,
+     "normal": 29096,
+     "risk": 4560,
+     "risk_pct": 14.35
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 31800,
+     "normal": 30264,
+     "risk": 1536,
+     "risk_pct": 4.83
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 31670,
+     "normal": 29882,
+     "risk": 1788,
+     "risk_pct": 5.65
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 33606,
+     "normal": 31664,
+     "risk": 1942,
+     "risk_pct": 5.78
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 31135,
+     "normal": 29360,
+     "risk": 1775,
+     "risk_pct": 5.7
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 32811,
+     "normal": 32093,
+     "risk": 718,
+     "risk_pct": 2.19
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 31624,
+     "normal": 28284,
+     "risk": 3340,
+     "risk_pct": 10.56
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 31795,
+     "normal": 28069,
+     "risk": 3726,
+     "risk_pct": 11.72
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 31691,
+     "normal": 30034,
+     "risk": 1653,
+     "risk_pct": 5.22
+    }
+   }
+  },
+  {
+   "zone_code": "12",
+   "zone": "เขตสุขภาพที่ 12",
+   "province_code": "92",
+   "province": "ตรัง",
+   "target": 123387,
+   "screened_all_9": 66973,
+   "total_risk_cases": 50396,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 16.94,
+   "top_risk_count": 11631,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 68656,
+     "normal": 60146,
+     "risk": 11631,
+     "risk_pct": 16.94
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 68501,
+     "normal": 63949,
+     "risk": 3911,
+     "risk_pct": 5.71
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 68431,
+     "normal": 63714,
+     "risk": 4717,
+     "risk_pct": 6.89
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 72613,
+     "normal": 67761,
+     "risk": 4852,
+     "risk_pct": 6.68
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 68777,
+     "normal": 64376,
+     "risk": 4401,
+     "risk_pct": 6.4
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 73614,
+     "normal": 72552,
+     "risk": 1062,
+     "risk_pct": 1.44
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 69679,
+     "normal": 62542,
+     "risk": 7137,
+     "risk_pct": 10.24
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 69305,
+     "normal": 59924,
+     "risk": 9381,
+     "risk_pct": 13.54
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 67828,
+     "normal": 64524,
+     "risk": 3304,
+     "risk_pct": 4.87
+    }
+   }
+  },
+  {
+   "zone_code": "12",
+   "zone": "เขตสุขภาพที่ 12",
+   "province_code": "93",
+   "province": "พัทลุง",
+   "target": 107560,
+   "screened_all_9": 61655,
+   "total_risk_cases": 46494,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 15.01,
+   "top_risk_count": 9753,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 64990,
+     "normal": 58213,
+     "risk": 9753,
+     "risk_pct": 15.01
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 63630,
+     "normal": 59845,
+     "risk": 3770,
+     "risk_pct": 5.92
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 62275,
+     "normal": 58302,
+     "risk": 3973,
+     "risk_pct": 6.38
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 66822,
+     "normal": 62415,
+     "risk": 4407,
+     "risk_pct": 6.6
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 62675,
+     "normal": 58785,
+     "risk": 3890,
+     "risk_pct": 6.21
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 66954,
+     "normal": 65827,
+     "risk": 1127,
+     "risk_pct": 1.68
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 65040,
+     "normal": 57987,
+     "risk": 7053,
+     "risk_pct": 10.84
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 65242,
+     "normal": 55813,
+     "risk": 9429,
+     "risk_pct": 14.45
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 63534,
+     "normal": 60439,
+     "risk": 3092,
+     "risk_pct": 4.87
+    }
+   }
+  },
+  {
+   "zone_code": "12",
+   "zone": "เขตสุขภาพที่ 12",
+   "province_code": "94",
+   "province": "ปัตตานี",
+   "target": 92159,
+   "screened_all_9": 38016,
+   "total_risk_cases": 24356,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 13.4,
+   "top_risk_count": 5451,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 40671,
+     "normal": 36782,
+     "risk": 5451,
+     "risk_pct": 13.4
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 41394,
+     "normal": 39709,
+     "risk": 1644,
+     "risk_pct": 3.97
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 39746,
+     "normal": 37562,
+     "risk": 2184,
+     "risk_pct": 5.49
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 43169,
+     "normal": 40235,
+     "risk": 2934,
+     "risk_pct": 6.8
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 41712,
+     "normal": 39540,
+     "risk": 2172,
+     "risk_pct": 5.21
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 46909,
+     "normal": 46379,
+     "risk": 530,
+     "risk_pct": 1.13
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 42100,
+     "normal": 38146,
+     "risk": 3954,
+     "risk_pct": 9.39
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 41925,
+     "normal": 38038,
+     "risk": 3887,
+     "risk_pct": 9.27
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 40215,
+     "normal": 38615,
+     "risk": 1600,
+     "risk_pct": 3.98
+    }
+   }
+  },
+  {
+   "zone_code": "12",
+   "zone": "เขตสุขภาพที่ 12",
+   "province_code": "95",
+   "province": "ยะลา",
+   "target": 68440,
+   "screened_all_9": 25982,
+   "total_risk_cases": 11332,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 10.28,
+   "top_risk_count": 2792,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 27157,
+     "normal": 25409,
+     "risk": 2792,
+     "risk_pct": 10.28
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 26617,
+     "normal": 25786,
+     "risk": 745,
+     "risk_pct": 2.8
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 26208,
+     "normal": 25347,
+     "risk": 861,
+     "risk_pct": 3.29
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 27536,
+     "normal": 26336,
+     "risk": 1200,
+     "risk_pct": 4.36
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 23276,
+     "normal": 22538,
+     "risk": 738,
+     "risk_pct": 3.17
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 27762,
+     "normal": 27432,
+     "risk": 330,
+     "risk_pct": 1.19
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 27097,
+     "normal": 25629,
+     "risk": 1468,
+     "risk_pct": 5.42
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 27150,
+     "normal": 24823,
+     "risk": 2327,
+     "risk_pct": 8.57
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 26275,
+     "normal": 25404,
+     "risk": 871,
+     "risk_pct": 3.31
+    }
+   }
+  },
+  {
+   "zone_code": "12",
+   "zone": "เขตสุขภาพที่ 12",
+   "province_code": "96",
+   "province": "นราธิวาส",
+   "target": 97788,
+   "screened_all_9": 41351,
+   "total_risk_cases": 27789,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 14.45,
+   "top_risk_count": 6256,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 43288,
+     "normal": 37859,
+     "risk": 6256,
+     "risk_pct": 14.45
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 41747,
+     "normal": 39529,
+     "risk": 1684,
+     "risk_pct": 4.03
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 41691,
+     "normal": 39064,
+     "risk": 2627,
+     "risk_pct": 6.3
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 43480,
+     "normal": 40325,
+     "risk": 3155,
+     "risk_pct": 7.26
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 41973,
+     "normal": 39807,
+     "risk": 2166,
+     "risk_pct": 5.16
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 44084,
+     "normal": 43083,
+     "risk": 1001,
+     "risk_pct": 2.27
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 43322,
+     "normal": 38924,
+     "risk": 4398,
+     "risk_pct": 10.15
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 43330,
+     "normal": 39443,
+     "risk": 3887,
+     "risk_pct": 8.97
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 41722,
+     "normal": 39107,
+     "risk": 2615,
+     "risk_pct": 6.27
+    }
+   }
+  },
+  {
+   "zone_code": "13",
+   "zone": "เขตสุขภาพที่ 13",
+   "province_code": "10",
+   "province": "กรุงเทพมหานคร",
+   "target": 0,
+   "screened_all_9": 0,
+   "total_risk_cases": 0,
+   "top_risk_key": "vision",
+   "top_risk_name": "การมองเห็น/สายตา",
+   "top_risk_pct": 0,
+   "top_risk_count": 0,
+   "domains": {
+    "vision": {
+     "name": "การมองเห็น/สายตา",
+     "screened": 0,
+     "normal": 0,
+     "risk": 0,
+     "risk_pct": 0
+    },
+    "urine": {
+     "name": "การกลั้นปัสสาวะ",
+     "screened": 0,
+     "normal": 0,
+     "risk": 0,
+     "risk_pct": 0
+    },
+    "hearing": {
+     "name": "การได้ยิน",
+     "screened": 0,
+     "normal": 0,
+     "risk": 0,
+     "risk_pct": 0
+    },
+    "adl": {
+     "name": "กิจวัตรประจำวัน (ADL)",
+     "screened": 0,
+     "normal": 0,
+     "risk": 0,
+     "risk_pct": 0
+    },
+    "cognition": {
+     "name": "ความคิดความจำ",
+     "screened": 0,
+     "normal": 0,
+     "risk": 0,
+     "risk_pct": 0
+    },
+    "depression": {
+     "name": "ภาวะซึมเศร้า (2Q)",
+     "screened": 0,
+     "normal": 0,
+     "risk": 0,
+     "risk_pct": 0
+    },
+    "movement": {
+     "name": "การเคลื่อนไหว/หกล้ม",
+     "screened": 0,
+     "normal": 0,
+     "risk": 0,
+     "risk_pct": 0
+    },
+    "oral": {
+     "name": "สุขภาพช่องปาก",
+     "screened": 0,
+     "normal": 0,
+     "risk": 0,
+     "risk_pct": 0
+    },
+    "nutrition": {
+     "name": "ภาวะโภชนาการ",
+     "screened": 0,
+     "normal": 0,
+     "risk": 0,
+     "risk_pct": 0
+    }
+   }
+  }
+ ]
+}

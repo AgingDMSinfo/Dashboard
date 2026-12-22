@@ -28,5 +28,5 @@ scratch/
 .vercel
 
 # Raw Excel exports are not published
-data/
+/data/
 *.xlsx
